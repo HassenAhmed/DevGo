@@ -4,7 +4,7 @@
 
 **DevGo متصفح أندرويد بأدوات مطور حقيقية.**
 
-[![Latest release](https://img.shields.io/github/v/release/HassenAhmed/DevGo)](https://github.com/HassenAhmed/DevGo/releases/latest) [![Downloads](https://img.shields.io/github/downloads/HassenAhmed/DevGo/total)](https://github.com/HassenAhmed/DevGo/releases) [![Website](https://img.shields.io/badge/website-hassenahmed.github.io%2FDevGo-blue)](https://hassenahmed.github.io/DevGo/)
+[![Latest release](https://img.shields.io/github/v/release/HassenAhmed/DevGo)](https://github.com/HassenAhmed/DevGo/releases/latest) [![Downloads](https://img.shields.io/github/downloads/HassenAhmed/DevGo/total)](https://github.com/HassenAhmed/DevGo/releases) [![Website](https://img.shields.io/badge/website-devgobrowser.com-blue)](https://devgobrowser.com/)
 
 DevGo is a native Android browser with an integrated developer-tools panel for inspecting and debugging websites directly on your phone. It is built for developers, testers, and curious users who want browser internals available without moving to a desktop first.
 
@@ -24,7 +24,7 @@ DevGo is supported by Start.io native ad cards on the start page. Ads are not sh
 
 ## Download
 
-Download the latest signed APK from the [official website](https://hassenahmed.github.io/DevGo/#/download) or [GitHub Releases](https://github.com/HassenAhmed/DevGo/releases/latest). Every release publishes a SHA-256 checksum so you can verify your download. DevGo is not on Google Play yet.
+Download the latest signed APK from the [official website](https://devgobrowser.com/#/download) or [GitHub Releases](https://github.com/HassenAhmed/DevGo/releases/latest). Every release publishes a SHA-256 checksum so you can verify your download. DevGo is not on Google Play yet.
 
 ## FAQ
 
@@ -63,7 +63,7 @@ Suggested screenshots:
 
 DevGo uses a Cloudflare-hosted backend for remote configuration. App installations are counted anonymously and that counting is always on; usage statistics are optional and are sent only if the user turns them on. Firebase App Check is used to help protect backend requests. The app also embeds the Start.io SDK for native ads on the start page, and shows owner-controlled cards clearly labelled "Sponsored" below the Shortcuts (never in Private tabs), for which only aggregate, anonymous impression and click counts are kept. This website counts page visits only in aggregate (day, page and country), with no cookies and no IP address or other identifier stored.
 
-Privacy policy: https://hassenahmed.github.io/DevGo/#/privacy
+Privacy policy: https://devgobrowser.com/#/privacy
 
 Start.io's own privacy policy: https://www.start.io/policy/privacy-policy-site/
 

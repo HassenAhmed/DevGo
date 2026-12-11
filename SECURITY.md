@@ -1,7 +1,7 @@
 # Security policy
 
 DevGo is an independent project. The official website is
-https://hassenahmed.github.io/DevGo/ and the only official download source is
+https://devgobrowser.com/ and the only official download source is
 the GitHub Releases page of this repository
 (https://github.com/HassenAhmed/DevGo/releases), linked from the website with
 a published SHA-256 checksum for each release.
