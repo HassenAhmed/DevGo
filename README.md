@@ -44,7 +44,7 @@ Suggested screenshots:
 
 ## Privacy
 
-DevGo uses a Cloudflare-hosted backend for remote configuration and consent-gated telemetry. Firebase App Check is used to help protect backend registration requests. The app also embeds the Start.io SDK for native ads on the start page.
+DevGo uses a Cloudflare-hosted backend for remote configuration. App installations are counted anonymously and that counting is always on; usage statistics are optional and are sent only if the user turns them on. Firebase App Check is used to help protect backend requests. The app also embeds the Start.io SDK for native ads on the start page, and shows owner-controlled cards clearly labelled "Sponsored" below the Shortcuts (never in Private tabs), for which only aggregate, anonymous impression and click counts are kept. This website counts page visits only in aggregate (day, page and country), with no cookies and no IP address or other identifier stored.
 
 Privacy policy: https://hassenahmed.github.io/DevGo/#/privacy
 
