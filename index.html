@@ -1263,7 +1263,7 @@ padding: <span class="c-ok">12px 20px</span>   border-radius: <span class="c-ok"
   function visit(page){
     if(page===lastVisit||VIEWS.indexOf(page)<0)return;
     lastVisit=page;
-    try{if(window.gtag)gtag('event','page_view',{page_path:page==='home'?'/':'/#/'+page,page_title:document.title})}catch(e){}
+    try{if(window.gtag){var vp=page==='home'?'/':'/'+page;gtag('event','page_view',{page_location:location.origin+vp,page_path:vp,page_title:document.title})}}catch(e){}
     try{
       var url='https://devgo-cloud.hassen-ahmed5238.workers.dev/v1/site-visit';
       var body=JSON.stringify({page:page});
