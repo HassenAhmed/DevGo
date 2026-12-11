@@ -495,25 +495,25 @@ html[dir="rtl"] .tile .big{right:auto;left:22px}
 @media(min-width:621px){.relbtn{width:auto;min-width:300px}}
 .prevhead{font-family:var(--display);font-weight:600;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.02em;margin:34px 0 14px}
 .prevlist{background:#fff;border-radius:20px;box-shadow:0 18px 36px -28px rgba(17,17,17,.4);overflow:hidden}
-.prevrow{display:flex;align-items:stretch;gap:8px;padding:6px 10px 6px 18px}
-[dir="rtl"] .prevrow{padding:6px 18px 6px 10px}
+.prevrow{display:flex;align-items:center;gap:16px;padding:14px 18px}
 .prevrow+.prevrow{border-top:1px solid #eceef2}
 .prevrow details{flex:1;min-width:0}
-.prevrow summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;cursor:pointer;list-style:none;padding:12px 4px;border-radius:12px}
+.prevrow summary{display:flex;align-items:center;gap:14px;cursor:pointer;list-style:none;padding:6px 2px;border-radius:12px}
 .prevrow summary::-webkit-details-marker{display:none}
+.previnfo{display:flex;flex-direction:column;gap:3px;min-width:0}
 .prevrow summary::after{content:"";flex:none;width:9px;height:9px;border-inline-end:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s;margin-inline-start:auto}
 .prevrow details[open] summary::after{transform:rotate(225deg)}
-.prevver{font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:-.01em}
-.prevmeta{color:var(--muted);font-size:14px;white-space:nowrap}
-.prevdl{align-self:center;flex:none;display:inline-flex;align-items:center;gap:7px;background:var(--cobalt);color:#fff;font-weight:600;font-size:14px;padding:10px 18px;border-radius:99px;text-decoration:none}
-.prevdl:hover{background:#173fae}
-.prevbody{padding:4px 4px 18px}
+.prevver{font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:-.01em;line-height:1.25}
+.prevmeta{color:var(--muted);font-size:14px;line-height:1.4}
+.prevrow .prevdl,.prevbody .prevdl{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;background:var(--cobalt);color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25;text-align:center;padding:12px 22px;border-radius:99px;white-space:nowrap}
+.prevrow .prevdl:hover,.prevbody .prevdl:hover{background:#173fae;color:#fff}
+.prevbody{padding:8px 2px 10px}
 .prevbody .relsha{margin-bottom:16px}
 .prevbody h4.logh{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 .prevbody ul{padding-inline-start:22px;margin:0 0 8px;display:grid;gap:6px}
 .prevbody .relasset{margin:14px 0 10px;font-size:16px}
 .prevbody .prevdl{margin-bottom:16px}
-@media(max-width:480px){.prevmeta{white-space:normal}.prevdl{padding:9px 14px}}
+@media(max-width:560px){.prevrow{flex-wrap:wrap;gap:10px 14px;padding:16px}.prevrow details{flex:1 1 100%}.prevrow .prevdl{width:100%;white-space:normal}}
 .dlnone{background:var(--ink);color:#fff}
 .dlnone h2{font-family:var(--display);font-weight:500;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;margin-bottom:10px;line-height:1.15}
 .dlnone p{color:rgba(255,255,255,.8);line-height:1.7}
@@ -1062,10 +1062,12 @@ padding: <span class="c-ok">12px 20px</span>   border-radius: <span class="c-ok"
     var wrap=el('div','prevrow');
     var det=el('details');
     var sum=el('summary');
-    sum.append(el('span','prevver',t.ver+' '+r.version));
-    if(r.prerelease)sum.append(el('span','relbadge pre',t.prerelease));
+    var info=el('span','previnfo');
+    info.append(el('span','prevver',t.ver+' '+r.version));
     var first=r.assets[0];
-    sum.append(el('span','prevmeta',r.date+' · '+(first.size/1048576).toFixed(2)+' '+t.mb));
+    info.append(el('span','prevmeta',r.date+' · '+(first.size/1048576).toFixed(2)+' '+t.mb));
+    sum.append(info);
+    if(r.prerelease)sum.append(el('span','relbadge pre',t.prerelease));
     det.append(sum);
     var body=el('div','prevbody');
     r.assets.forEach(function(x){
