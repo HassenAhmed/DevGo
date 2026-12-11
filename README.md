@@ -4,6 +4,8 @@
 
 **DevGo متصفح أندرويد بأدوات مطور حقيقية.**
 
+[![Latest release](https://img.shields.io/github/v/release/HassenAhmed/DevGo)](https://github.com/HassenAhmed/DevGo/releases/latest) [![Downloads](https://img.shields.io/github/downloads/HassenAhmed/DevGo/total)](https://github.com/HassenAhmed/DevGo/releases) [![Website](https://img.shields.io/badge/website-hassenahmed.github.io%2FDevGo-blue)](https://hassenahmed.github.io/DevGo/)
+
 DevGo is a native Android browser with an integrated developer-tools panel for inspecting and debugging websites directly on your phone. It is built for developers, testers, and curious users who want browser internals available without moving to a desktop first.
 
 ## Highlights
@@ -12,7 +14,8 @@ DevGo is a native Android browser with an integrated developer-tools panel for i
 - **Shield protection** — built-in ad and tracking protection for web pages.
 - **Private tabs** — browse in private tabs without adding that activity to the normal browsing surfaces.
 - **Shortcuts start page** — frequent and manually added sites in one compact grid.
-- **Arabic and RTL support** — the interface supports Arabic and right-to-left layouts.
+- **Desktop mode** — real desktop user agent, client hints, and viewport applied to websites, switching both ways with automatic reload.
+- **English interface** — the app UI is in English; the official website is available in 22 languages.
 - **Reading mode** — a calmer view for long-form pages.
 - **Downloads** — download files from the browser and manage them in the app.
 - **Everything open** — there is no Pro tier and no feature paywall. DevTools and the other features are available to everyone.
@@ -21,7 +24,21 @@ DevGo is supported by Start.io native ad cards on the start page. Ads are not sh
 
 ## Download
 
-Download the latest release APK from [GitHub Releases](https://github.com/HassenAhmed/DevGo/releases/latest).
+Download the latest signed APK from the [official website](https://hassenahmed.github.io/DevGo/#/download) or [GitHub Releases](https://github.com/HassenAhmed/DevGo/releases/latest). Every release publishes a SHA-256 checksum so you can verify your download. DevGo is not on Google Play yet.
+
+## FAQ
+
+**What is the best Android browser with DevTools?** DevGo is built around real on-device developer tools — Console, Network, Elements, Debugger, and Performance — with no laptop or remote-debugging setup.
+
+**Can I inspect element on Android?** Yes, DevGo includes an Elements inspector on the phone itself.
+
+**Is DevGo free?** Yes, with no Pro tier and no feature paywall. It is supported by clearly labelled ad cards on the start page, never in private tabs.
+
+**How is DevGo different from Chrome on Android?** Chrome for Android does not expose a built-in DevTools panel on the phone. DevGo puts DevTools, Shield protection, private tabs, and desktop mode in one native browser.
+
+## Keywords
+
+Android browser · DevTools on Android · inspect element Android · mobile web debugging · browser for developers · private browser · ad blocker browser · desktop mode browser
 
 ## Screenshots
 
@@ -40,7 +57,7 @@ Suggested screenshots:
 - Elements inspection
 - Shield protection
 - Private tab
-- Arabic RTL interface
+- Desktop mode on a website
 
 ## Privacy
 
