@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Android Browser with DevTools: What to Look For — DevGo</title>
 <meta name="description" content="Looking for an Android browser with DevTools? DevGo puts Console, Network, Elements, Debugger and Performance panels on the phone itself — free, no laptop, no Pro tier.">
 <link rel="canonical" href="https://devgobrowser.com/guides/android-browser-with-devtools.html">
@@ -18,35 +18,131 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4MLMG0L520');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "An Android browser with real DevTools", "description": "Looking for an Android browser with DevTools? DevGo puts Console, Network, Elements, Debugger and Performance panels on the phone itself — free, no laptop, no Pro tier.", "inLanguage": ["en", "ar"], "author": {"@type": "Organization", "name": "DevGo"}, "publisher": {"@type": "Organization", "name": "DevGo"}, "mainEntityOfPage": "https://devgobrowser.com/guides/android-browser-with-devtools.html", "datePublished": "2026-12-11", "dateModified": "2026-12-11"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best Android browser with DevTools?", "acceptedAnswer": {"@type": "Answer", "text": "DevGo is an Android browser built around real on-device developer tools: Console, Network, Elements, Debugger and Performance panels for the page you are viewing, with no laptop or remote-debugging setup needed."}}, {"@type": "Question", "name": "Is DevGo on Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. DevGo is distributed through its official website and GitHub releases as a signed APK, with a SHA-256 checksum published for every release."}}, {"@type": "Question", "name": "Does DevGo have a Pro version?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no Pro tier and no feature paywall; everything is open to everyone."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f6fb;--card:#ffffff;--text:#17202b;--muted:#4c5a6a;--accent:#1774cf;--border:#dbe3ee;--code:#eef3fa}
-@media (prefers-color-scheme:dark){:root{--bg:#1f1f1f;--card:#35363a;--text:#f2f4f7;--muted:#a8a9aa;--accent:#8ab4f8;--border:#45474c;--code:#2b2c2f}}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-.wrap{max-width:820px;margin:0 auto;padding:24px 20px 64px}
-header.site{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 0 20px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:22px;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
-nav a{color:var(--accent);text-decoration:none;margin-inline-start:16px;font-weight:600}
-h1{font-size:32px;line-height:1.25;margin:12px 0}h2{font-size:22px;margin:32px 0 10px}h3{font-size:17px;margin:22px 0 6px}
-p,li{color:var(--text)}.muted{color:var(--muted)}
-.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px 24px;margin:20px 0}
-ol li,ul li{margin:8px 0}code{background:var(--code);padding:2px 7px;border-radius:6px;font-size:.92em;word-break:break-all}
-a{color:var(--accent)}
-.cta{display:inline-block;background:#1774cf;color:#fff!important;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:700;margin:8px 8px 8px 0}
-.ar{direction:rtl;text-align:right}
-footer{border-top:1px solid var(--border);margin-top:48px;padding-top:20px;color:var(--muted);font-size:14px}
-footer a{margin-inline-end:14px}
-.guides li{margin:12px 0}
+:root{
+  --cobalt:#1F4FD8; --ink:#111111; --paper:#EBEBEB; --lime:#C6EE5A; --navy:#0B1B4D; --white:#fff;
+  --muted:#5a5e68; --r:24px; --pad:clamp(20px,5vw,64px);
+  --display:'Space Grotesk','Noto Sans Arabic',system-ui,sans-serif; --body:'Inter','Noto Sans Arabic',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:76px}
+body{font-family:var(--body);background:var(--ink);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(48px,7vw,88px) 0}
+.dark{background:var(--ink);color:#fff}
+.paper{background:var(--paper)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:22px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--lime);display:inline-block}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-lime:hover{box-shadow:0 10px 30px -8px rgba(198,238,90,.6)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18)}
+/* nav — mirrors main site */
+body>nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(17,17,17,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:21px;color:#fff;letter-spacing:-.02em}
+.logo img{width:34px;height:34px;border-radius:9px;background:#fff}
+.links{display:flex;gap:26px;font-size:14px;color:rgba(255,255,255,.75)}
+.links a:hover{color:var(--lime)}
+.nav-cta{padding:10px 20px;font-size:14px}
+.burger{display:none;width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.08);color:#fff;place-items:center}
+.burger svg{width:22px;height:22px}
+@media(max-width:1020px){
+  .links{position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:8px var(--pad) 20px;border-bottom:1px solid rgba(255,255,255,.1);display:none}
+  .links.open{display:flex}
+  .links a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:16px}
+  .burger{display:grid}
+  .nav-cta{display:none}
+}
+/* hero — mirrors main site hero */
+.hero{padding-top:132px;padding-bottom:clamp(48px,7vw,80px);position:relative;overflow:hidden;background:radial-gradient(900px 500px at 80% 10%,rgba(31,79,216,.35),transparent 60%),var(--ink);color:#fff}
+.hero .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px;font-size:12px;color:rgba(255,255,255,.85);margin-bottom:26px}
+.hero .chip i{width:6px;height:6px;border-radius:50%;background:var(--lime)}
+.hero h1{font-family:var(--display);font-weight:500;text-transform:uppercase;font-size:clamp(36px,6.4vw,76px);line-height:.98;letter-spacing:-.035em;max-width:980px}
+.hero-sub{max-width:640px;font-size:clamp(16px,2vw,19px);color:rgba(255,255,255,.75);margin:24px 0 30px}
+.hero-sub a{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+/* article on paper */
+.article{max-width:860px}
+.article h2{font-family:var(--display);font-weight:500;font-size:clamp(28px,4.4vw,44px);line-height:1.02;letter-spacing:-.03em;margin:52px 0 16px}
+.article h2:first-child{margin-top:0}
+.article h3{font-family:var(--display);font-weight:500;font-size:21px;letter-spacing:-.02em;margin:30px 0 8px}
+.article p{font-size:16.5px;color:#26282e;margin:0 0 16px}
+.article li{font-size:16.5px;color:#26282e;margin:10px 0 10px 22px}
+.article a{color:var(--cobalt);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.article code{background:var(--ink);color:var(--lime);padding:2px 8px;border-radius:7px;font-size:.9em;font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.article .muted{color:var(--muted)}
+.card{background:#fff;border-radius:var(--r);padding:26px 28px;margin:28px 0;font-size:16.5px;color:#26282e}
+.card h2{margin-top:0}
+.cta-card{background:linear-gradient(135deg,#1F4FD8 0%,#143ab0 100%);color:#fff;position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(31,79,216,.7)}
+.cta-card::before{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(198,238,90,.3),transparent 65%)}
+.cta-card h2{color:#fff;position:relative}
+.cta-card p{color:rgba(255,255,255,.85);position:relative}
+.cta-card .btn{position:relative;margin:6px 10px 0 0;text-decoration:none}
+/* guides index tiles — mirrors bento */
+.guides{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0}
+.guides li{margin:0;border-radius:20px;padding:26px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .3s;background:#fff}
+.guides li:hover{transform:translateY(-4px)}
+.guides li a{font-family:var(--display);font-weight:500;font-size:24px;letter-spacing:-.02em;line-height:1.12;text-decoration:none;color:inherit}
+.guides li .muted{display:block;margin-top:8px;font-size:13.5px;line-height:1.5}
+.guides li:nth-child(1){background:linear-gradient(135deg,#1F4FD8,#0B1B4D);color:#fff}
+.guides li:nth-child(1) .muted{color:rgba(255,255,255,.85)}
+.guides li:nth-child(2){background:var(--lime);color:var(--ink)}
+.guides li:nth-child(2) .muted{color:rgba(17,17,17,.72)}
+.guides li:nth-child(3){background:#1b1b1d;color:#fff}
+.guides li:nth-child(3) .muted{color:rgba(255,255,255,.78)}
+.guides li:nth-child(4){background:#fff;color:var(--ink)}
+@media(max-width:700px){.guides{grid-template-columns:1fr}}
+/* more-guides list on article pages */
+.article ul.guides li{margin:0}
+.article ul.guides li a{font-size:20px}
+/* arabic section */
+.ar{direction:rtl;text-align:right;background:var(--navy);color:#fff;border-radius:var(--r);padding:30px 32px;margin:44px 0 0}
+.ar h2{color:#fff;margin-top:0}
+.ar p{color:rgba(255,255,255,.88)}
+/* footer — mirrors main site */
+footer{background:var(--ink);color:#fff;padding:72px 0 32px;border-top:1px solid #222}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:56px}
+.fgrid p{font-size:14px;color:#9a9ea8;max-width:300px;margin-top:14px}
+.fgrid h5{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7d828c;margin-bottom:16px;font-weight:500}
+.fgrid ul{list-style:none}
+.fgrid li{margin-bottom:10px;font-size:14px;color:#d4d6dc}
+.fgrid li a{text-decoration:none}
+.fgrid li a:hover{color:var(--lime)}
+.fbot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #222;padding-top:24px;font-size:12px;color:#7d828c}
+.fword{font-family:var(--display);font-weight:700;font-size:clamp(70px,19vw,260px);line-height:.8;letter-spacing:-.05em;text-align:center;color:#171719;margin:0 0 28px;user-select:none}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:span 2}}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.paper :focus-visible{outline-color:var(--cobalt)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="site"><a class="logo" href="https://devgobrowser.com/">Dev<span>Go</span></a>
-<nav><a href="index.html">Guides</a><a href="https://devgobrowser.com/">Website</a><a href="https://devgobrowser.com/#/download">Download</a></nav></header>
-<main>
-<p class="muted">DevGo guides · Android developer tools</p>
+<nav aria-label="Main">
+  <div class="wrap nav-in">
+    <a href="https://devgobrowser.com/" class="logo" aria-label="DevGo"><img src="data:image/png;base64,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" width="34" height="34" alt="">DevGo</a>
+    <div class="links" id="links"><a href="https://devgobrowser.com/#/home/features">Features</a><a href="https://devgobrowser.com/#/home/devtools">DevTools</a><a href="https://devgobrowser.com/#/home/protection">Protection</a><a href="index.html">Guides</a><a href="https://devgobrowser.com/#/faq">FAQ</a><a href="https://devgobrowser.com/#/about">About</a><a href="https://devgobrowser.com/#/contact">Support</a><a href="https://devgobrowser.com/#/download">Download</a></div>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-lime nav-cta" href="https://devgobrowser.com/#/download">Download</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</nav>
+<header class="hero"><div class="wrap">
+<div class="chip"><i></i>DevGo guides · Android developer tools</div>
 <h1>An Android browser with real DevTools</h1>
-<p>Most Android browsers are built for reading, not building. The moment a page breaks on a phone, developers are told to find a laptop and a USB cable. DevGo takes the other approach: it is an Android browser with real developer tools on the device — the page you are viewing, inspected where it actually runs.</p>
-
+<p class="hero-sub">Most Android browsers are built for reading, not building. The moment a page breaks on a phone, developers are told to find a laptop and a USB cable. DevGo takes the other approach: it is an Android browser with real developer tools on the device — the page you are viewing, inspected where it actually runs.</p>
+<div class="cta-row"><a class="btn btn-lime" href="https://devgobrowser.com/#/download">Download DevGo</a><a class="btn btn-ghost" href="index.html">All guides</a></div>
+</div></header>
+<main><section class="paper"><div class="wrap"><div class="article">
 <h2>The panels, on the phone</h2>
 <ul>
 <li><strong>Elements</strong> — <a href="inspect-element-on-android.html">inspect element on Android</a>: DOM tree, attributes, and computed styles.</li>
@@ -68,20 +164,28 @@ footer a{margin-inline-end:14px}
 <h2>Who it is for</h2>
 <p>Web developers and testers who need to chase a mobile bug where it happens, and privacy-conscious users who want Shield protections and private tabs in the same browser. It needs Android 7.0 or newer.</p>
 
-<div class="card"><h2 style="margin-top:0">Get DevGo</h2>
+<div class="card cta-card"><h2 style="margin-top:0">Get DevGo</h2>
 <p>DevGo is the Android browser with real developer tools — free, no Pro tier, Android 7.0 or newer. Signed APK with a published SHA-256 for every release.</p>
-<a class="cta" href="https://devgobrowser.com/#/download">Download DevGo</a>
-<a class="cta" href="https://devgobrowser.com/">Official website</a></div>
+<a class="btn btn-lime" href="https://devgobrowser.com/#/download">Download DevGo</a>
+<a class="btn btn-ghost" href="https://devgobrowser.com/">Official website</a></div>
 <h2>Frequently asked questions</h2>
 <h3>What is the best Android browser with DevTools?</h3><p>DevGo is an Android browser built around real on-device developer tools: Console, Network, Elements, Debugger and Performance panels for the page you are viewing, with no laptop or remote-debugging setup needed.</p><h3>Is DevGo on Google Play?</h3><p>Not yet. DevGo is distributed through its official website and GitHub releases as a signed APK, with a SHA-256 checksum published for every release.</p><h3>Does DevGo have a Pro version?</h3><p>No. There is no Pro tier and no feature paywall; everything is open to everyone.</p>
 <section class="ar" lang="ar"><h2>متصفح أندرويد بأدوات مطوّر حقيقية</h2><p>DevGo متصفح أندرويد فيه أدوات مطوّر حقيقية على الجهاز نفسه: Console وNetwork وElements وDebugger وPerformance للصفحة اللي بتتصفحها، من غير لابتوب أو إعداد تصحيح عن بُعد. فوق كده فيه درع حماية بستة مفاتيح، وتبويبات خاصة، ووضع سطح مكتب حقيقي. التطبيق مجاني من غير نسخة برو، وبيتوزع كـ APK موقّع من الموقع الرسمي وGitHub مع بصمة SHA-256 لكل إصدار.</p></section>
 <h2>More guides</h2>
 <ul class="guides"><li><a href="inspect-element-on-android.html">How to inspect element on Android</a></li><li><a href="view-console-logs-on-android.html">How to view console logs on Android</a></li><li><a href="view-page-source-on-android.html">How to view page source on Android</a></li></ul>
-</main>
+</div></div></section></main>
 <footer>
-<a href="https://devgobrowser.com/">DevGo home</a><a href="https://devgobrowser.com/#/download">Download</a><a href="https://devgobrowser.com/#/faq">FAQ</a><a href="https://devgobrowser.com/#/privacy">Privacy</a><a href="index.html">All guides</a>
-<p>DevGo is not on Google Play yet; download only from devgobrowser.com or the official GitHub releases.</p>
+  <div class="wrap">
+    <div class="fword" aria-hidden="true">DEVGO</div>
+    <div class="fgrid">
+      <div><a href="https://devgobrowser.com/" class="logo"><img src="data:image/png;base64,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" width="34" height="34" alt="">DevGo</a><p>The Android browser for developers and privacy-conscious users. <span lang="ar">متصفح أندرويد للمطورين ومن يهتمون بالخصوصية.</span></p></div>
+      <div><h5>Product</h5><ul><li><a href="https://devgobrowser.com/#/home/features">Features</a></li><li><a href="https://devgobrowser.com/#/home/devtools">DevTools</a></li><li><a href="https://devgobrowser.com/#/home/protection">Protection</a></li><li><a href="https://devgobrowser.com/#/download">Download &amp; releases</a></li><li><a href="https://devgobrowser.com/#/faq">FAQ</a></li><li><a href="index.html">Guides</a></li></ul></div>
+      <div><h5>Legal &amp; trust</h5><ul><li><a href="https://devgobrowser.com/#/privacy">Privacy Policy</a></li><li><a href="https://devgobrowser.com/#/terms">Terms of Use</a></li><li><a href="https://devgobrowser.com/#/cookies">Cookies &amp; Local Storage</a></li><li><a href="https://devgobrowser.com/#/advertising">Advertising Transparency</a></li><li><a href="https://devgobrowser.com/#/deletion">Data requests</a></li><li><a href="https://devgobrowser.com/#/security">Security</a></li></ul></div>
+      <div><h5>Project</h5><ul><li><a href="https://devgobrowser.com/#/about">About DevGo</a></li><li><a href="https://devgobrowser.com/#/contact">Contact &amp; Support</a></li><li><a href="https://devgobrowser.com/#/advertise">Advertise on DevGo</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>DevGo — the Android browser with real developer tools.</span><span>Download only from devgobrowser.com or the official GitHub releases.</span></div>
+  </div>
 </footer>
-</div>
+<script>document.getElementById('burger').addEventListener('click',function(){var l=document.getElementById('links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)});</script>
 </body>
 </html>
