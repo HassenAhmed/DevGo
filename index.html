@@ -551,6 +551,18 @@ footer .fgrid li a{text-decoration:none}
 @media(max-width:360px){.facts{grid-template-columns:1fr}}
 .layer .sw{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)}
 .layer[aria-checked="true"] .sw{box-shadow:none}
+
+/* ---- defect fixes 2026-12-12: mobile footer ---- */
+footer{overflow:hidden}
+.fword{max-width:100%;overflow:hidden;white-space:nowrap}
+@media(max-width:900px){
+ .fgrid{grid-template-columns:1fr 1fr;gap:36px 28px}
+ .fgrid>div:first-child{grid-column:1/-1}
+ .fgrid p{max-width:420px}
+ .fgrid li{margin-bottom:12px;line-height:1.45}
+}
+@media(max-width:760px){.fword{font-size:clamp(54px,16.5vw,110px)}}
+@media(max-width:420px){.fgrid{gap:32px 20px}}
 </style>
 <noscript><style>.view[hidden]{display:block!important}.rv{opacity:1!important;transform:none!important}[data-l="ar"]{display:none!important}</style></noscript>
 </head>
