@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>How to View Page Source on Android — DevGo</title>
+<meta name="description" content="View page source on Android three ways: the view-source trick, Chrome remote debugging, and DevGo’s on-device Sources and Elements panels for the live DOM.">
+<link rel="canonical" href="https://devgobrowser.com/guides/view-page-source-on-android.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DevGo">
+<meta property="og:title" content="How to View Page Source on Android — DevGo">
+<meta property="og:description" content="View page source on Android three ways: the view-source trick, Chrome remote debugging, and DevGo’s on-device Sources and Elements panels for the live DOM.">
+<meta property="og:url" content="https://devgobrowser.com/guides/view-page-source-on-android.html">
+<meta property="og:image" content="https://devgobrowser.com/og.svg">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4MLMG0L520"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4MLMG0L520');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to view page source on Android", "description": "View page source on Android three ways: the view-source trick, Chrome remote debugging, and DevGo’s on-device Sources and Elements panels for the live DOM.", "inLanguage": ["en", "ar"], "author": {"@type": "Organization", "name": "DevGo"}, "publisher": {"@type": "Organization", "name": "DevGo"}, "mainEntityOfPage": "https://devgobrowser.com/guides/view-page-source-on-android.html", "datePublished": "2026-12-11", "dateModified": "2026-12-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I view page source on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Type view-source: before the URL in the address bar to see the raw HTML, or open the page in DevGo and use the Sources and Elements panels to see the files and the live DOM on the phone itself."}}, {"@type": "Question", "name": "Why does view-source look empty for some sites?", "acceptedAnswer": {"@type": "Answer", "text": "Because view-source shows the original HTML the server sent. Pages built by JavaScript add most of their content after load, which only appears in the live DOM — visible in an Elements panel."}}, {"@type": "Question", "name": "Is DevGo free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. DevGo is free with no Pro tier and no feature paywall, distributed as a signed APK from its official website and GitHub releases."}}]}</script>
+<style>
+:root{--bg:#f4f6fb;--card:#ffffff;--text:#17202b;--muted:#4c5a6a;--accent:#1774cf;--border:#dbe3ee;--code:#eef3fa}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1f1f;--card:#35363a;--text:#f2f4f7;--muted:#a8a9aa;--accent:#8ab4f8;--border:#45474c;--code:#2b2c2f}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:24px 20px 64px}
+header.site{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 0 20px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
+nav a{color:var(--accent);text-decoration:none;margin-inline-start:16px;font-weight:600}
+h1{font-size:32px;line-height:1.25;margin:12px 0}h2{font-size:22px;margin:32px 0 10px}h3{font-size:17px;margin:22px 0 6px}
+p,li{color:var(--text)}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px 24px;margin:20px 0}
+ol li,ul li{margin:8px 0}code{background:var(--code);padding:2px 7px;border-radius:6px;font-size:.92em;word-break:break-all}
+a{color:var(--accent)}
+.cta{display:inline-block;background:#1774cf;color:#fff!important;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:700;margin:8px 8px 8px 0}
+.ar{direction:rtl;text-align:right}
+footer{border-top:1px solid var(--border);margin-top:48px;padding-top:20px;color:var(--muted);font-size:14px}
+footer a{margin-inline-end:14px}
+.guides li{margin:12px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a class="logo" href="https://devgobrowser.com/">Dev<span>Go</span></a>
+<nav><a href="index.html">Guides</a><a href="https://devgobrowser.com/">Website</a><a href="https://devgobrowser.com/#/download">Download</a></nav></header>
+<main>
+<p class="muted">DevGo guides · Android developer tools</p>
+<h1>How to view page source on Android</h1>
+<p>On desktop, View Source is one right-click away. On Android it is oddly hidden. There are three real ways to do it, and they show you different things — the original HTML the server sent, or the live DOM after scripts ran. Here is each one, honestly.</p>
+
+<h2>Option 1: the <code>view-source:</code> prefix</h2>
+<p>In many Android browsers you can type <code>view-source:</code> before a URL in the address bar — for example <code>view-source:https://example.com</code> — to see the raw HTML exactly as the server sent it. It is quick and needs no install, but it is plain text: no DOM tree, no computed styles, and nothing scripts added or changed after load. For a page built by JavaScript, the source can look almost empty.</p>
+<h2>Option 2: DevGo Sources and Elements (live DOM)</h2>
+<ol>
+<li><strong>Install DevGo</strong> from the <a href="https://devgobrowser.com/#/download">official download page</a> — free, signed APK, Android 7.0 or newer, no Pro tier.</li>
+<li><strong>Open the page</strong> in a normal tab (DevTools is off in private tabs, by design).</li>
+<li><strong>Open the DevTools panel</strong> from the browser menu. <strong>Sources</strong> shows the files behind the page; <strong>Elements</strong> shows the live DOM — the document as it exists now, after scripts ran.</li>
+<li>Tap any element to see its attributes and computed styles, and check the <a href="view-console-logs-on-android.html">Console</a> if something in the markup is not behaving.</li>
+</ol>
+<p>The live DOM is usually what you actually want when debugging: it is what the phone rendered, at the phone's viewport, including everything frameworks injected.</p>
+<h2>Option 3: Chrome remote debugging from a laptop</h2>
+<p>Enable USB debugging on the phone, connect it to a computer, and open <code>chrome://inspect</code> in desktop Chrome. You get the full desktop DevTools, including Sources, at the cost of a laptop, a cable, and setup. Worth it for long sessions; overkill for "what does this page actually contain?"</p>
+<h2>Which one should you use?</h2>
+<ul>
+<li><strong>Raw HTML as served:</strong> the <code>view-source:</code> prefix.</li>
+<li><strong>What the phone really rendered:</strong> DevGo Elements and Sources, on the device.</li>
+<li><strong>Full desktop tooling:</strong> Chrome remote debugging with a computer.</li>
+</ul>
+
+<div class="card"><h2 style="margin-top:0">Get DevGo</h2>
+<p>DevGo is the Android browser with real developer tools — free, no Pro tier, Android 7.0 or newer. Signed APK with a published SHA-256 for every release.</p>
+<a class="cta" href="https://devgobrowser.com/#/download">Download DevGo</a>
+<a class="cta" href="https://devgobrowser.com/">Official website</a></div>
+<h2>Frequently asked questions</h2>
+<h3>How do I view page source on Android?</h3><p>Type view-source: before the URL in the address bar to see the raw HTML, or open the page in DevGo and use the Sources and Elements panels to see the files and the live DOM on the phone itself.</p><h3>Why does view-source look empty for some sites?</h3><p>Because view-source shows the original HTML the server sent. Pages built by JavaScript add most of their content after load, which only appears in the live DOM — visible in an Elements panel.</p><h3>Is DevGo free?</h3><p>Yes. DevGo is free with no Pro tier and no feature paywall, distributed as a signed APK from its official website and GitHub releases.</p>
+<section class="ar" lang="ar"><h2>عرض مصدر الصفحة على أندرويد</h2><p>فيه تلات طرق حقيقية: كتابة view-source: قبل الرابط ودي بتوريك الـ HTML الخام زي ما السيرفر بعته، أو لوحتا Sources وElements في DevGo ودي بتوريك الملفات والـ DOM الحي بعد ما السكريبتات اشتغلت — وده غالبًا اللي محتاجه فعلًا — أو التصحيح عن بُعد من لابتوب بكابل USB. DevGo مجاني وبيشتغل على الجهاز نفسه من غير كمبيوتر.</p></section>
+<h2>More guides</h2>
+<ul class="guides"><li><a href="inspect-element-on-android.html">How to inspect element on Android</a></li><li><a href="android-browser-with-devtools.html">An Android browser with real DevTools</a></li><li><a href="view-console-logs-on-android.html">How to view console logs on Android</a></li></ul>
+</main>
+<footer>
+<a href="https://devgobrowser.com/">DevGo home</a><a href="https://devgobrowser.com/#/download">Download</a><a href="https://devgobrowser.com/#/faq">FAQ</a><a href="https://devgobrowser.com/#/privacy">Privacy</a><a href="index.html">All guides</a>
+<p>DevGo is not on Google Play yet; download only from devgobrowser.com or the official GitHub releases.</p>
+</footer>
+</div>
+</body>
+</html>
