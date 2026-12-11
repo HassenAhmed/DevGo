@@ -1,0 +1,4 @@
+Contact: https://github.com/HassenAhmed/DevGo/issues
+Policy: https://github.com/HassenAhmed/DevGo/blob/main/SECURITY.md
+Preferred-Languages: en, ar
+Canonical: https://hassenahmed.github.io/DevGo/.well-known/security.txt
