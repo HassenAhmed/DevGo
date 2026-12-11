@@ -46,7 +46,7 @@ Suggested screenshots:
 
 DevGo uses a Cloudflare-hosted backend for remote configuration and consent-gated telemetry. Firebase App Check is used to help protect backend registration requests. The app also embeds the Start.io SDK for native ads on the start page.
 
-Read the current draft privacy policy: [privacy.html](privacy.html)
+Privacy policy: https://hassenahmed.github.io/DevGo/#/privacy
 
 Start.io's own privacy policy: https://www.start.io/policy/privacy-policy-site/
 
