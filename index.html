@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevGo — The Android Browser with Real Developer Tools</title>
+  <meta name="description" content="DevGo is the Android browser with real developer tools: Console, Network, Elements, Debugger, Performance, Shield protection, private tabs, Arabic RTL, and reading mode.">
+  <meta name="keywords" content="DevGo, Android browser, developer tools, DevTools Android, mobile web debugging, browser console Android, network inspector Android, Shield browser, private tabs, Arabic browser">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://hassenahmed.github.io/DevGo/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DevGo — The Android Browser with Real Developer Tools">
+  <meta property="og:description" content="DevGo is the Android browser with real developer tools. Inspect, debug, and browse directly from your Android phone.">
+  <meta property="og:url" content="https://hassenahmed.github.io/DevGo/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="DevGo — The Android Browser with Real Developer Tools">
+  <meta name="twitter:description" content="DevGo متصفح أندرويد بأدوات مطور حقيقية. Console, Network, Elements, Debugger, Performance, Shield, and private tabs.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DevGo",
+    "operatingSystem": "Android",
+    "applicationCategory": "BrowserApplication",
+    "softwareVersion": "1.0.0",
+    "description": "DevGo is the Android browser with real developer tools, including Console, Network, Elements, Debugger, Performance, Shield protection, private tabs, Arabic RTL support, and reading mode.",
+    "downloadUrl": "https://github.com/HassenAhmed/DevGo/releases/latest",
+    "url": "https://hassenahmed.github.io/DevGo/",
+    "inLanguage": ["en", "ar", "es", "pt-BR", "fr", "de", "hi", "id", "tr", "zh-CN", "ru", "fa", "bn", "ur", "ja", "ko", "vi", "it", "th", "pl", "nl", "uk", "ta", "te", "mr"]
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #1f1f1f;
+      --card: #35363a;
+      --card-2: #2f2f31;
+      --text: #f2f2f2;
+      --muted: #c9c9c9;
+      --accent: #8ab4f8;
+      --accent-fill: #1774cf;
+      --border: rgba(255,255,255,.12);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent); }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(31,31,31,.94);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.25rem; letter-spacing: -.02em; }
+    .mark {
+      width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center;
+      background: var(--accent-fill); color: #fff; font-weight: 900;
+    }
+    .nav-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { padding: 88px 0 64px; }
+    .eyebrow { color: var(--accent); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5.6rem); line-height: 1.02; letter-spacing: -.055em; margin: 18px 0; max-width: 920px; }
+    .lede { color: var(--muted); font-size: clamp(1.08rem, 2vw, 1.35rem); max-width: 760px; }
+    .arabic { direction: rtl; text-align: right; font-size: 1.18rem; color: var(--text); }
+    .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 22px; border-radius: 999px; text-decoration: none; font-weight: 800;
+      border: 1px solid var(--border);
+    }
+    .button.primary { background: var(--accent-fill); color: #fff; border-color: transparent; }
+    .button.secondary { background: var(--card); color: var(--text); }
+    .note { color: var(--muted); font-size: .95rem; margin-top: 16px; }
+    section { padding: 54px 0; }
+    h2 { font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.04em; line-height: 1.12; margin: 0 0 18px; }
+    .section-lede { color: var(--muted); max-width: 760px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 30px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; }
+    .card h3 { margin: 0 0 10px; font-size: 1.18rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+    .panel { background: var(--card-2); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; }
+    .panel p, .panel li { color: var(--muted); }
+    .language-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 30px; }
+    .language-card details { margin-top: 18px; background: var(--card-2); }
+    .faq { display: grid; gap: 14px; margin-top: 28px; }
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; }
+    summary { cursor: pointer; font-weight: 800; }
+    details p { color: var(--muted); margin-bottom: 0; }
+    footer { border-top: 1px solid var(--border); padding: 36px 0 52px; color: var(--muted); }
+    .footer-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    @media (max-width: 820px) {
+      .grid, .split, .language-grid { grid-template-columns: 1fr; }
+      .nav { align-items: flex-start; flex-direction: column; }
+      .hero { padding-top: 58px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand"><span class="mark" aria-hidden="true">D</span> DevGo</div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#devtools">DevTools</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#languages">Languages</a>
+        <a href="#faq">FAQ</a>
+        <a href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Android browser · Developer tools · Arabic RTL</div>
+        <h1>DevGo is the Android browser with real developer tools.</h1>
+        <p class="lede">Browse, inspect, and debug websites directly from your Android phone — with Console, Network, Elements, Debugger, Performance, Shield protection, private tabs, and reading mode in one browser.</p>
+        <p class="arabic" lang="ar">DevGo متصفح أندرويد بأدوات مطور حقيقية — تصفح وافحص وصحح المواقع مباشرة من هاتفك.</p>
+        <div class="actions" id="download">
+          <a class="button primary" href="https://github.com/HassenAhmed/DevGo/releases/latest">Download from GitHub Releases</a>
+          <a class="button secondary" href="#features">Explore features</a>
+        </div>
+        <p class="note">Release availability depends on the owner publishing the GitHub release and making it accessible.</p>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>One browser for browsing and building.</h2>
+        <p class="section-lede">DevGo keeps everyday browsing fast and familiar, then opens a real toolset when a page needs inspection.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Real DevTools</h3>
+            <p>Console, Network, Elements, Debugger, and Performance tools are integrated into the browser for the page you are viewing.</p>
+          </article>
+          <article class="card">
+            <h3>Shield protection</h3>
+            <p>Built-in protection helps block web ads and trackers while you browse.</p>
+          </article>
+          <article class="card">
+            <h3>Private tabs</h3>
+            <p>Open private tabs separately from your normal browsing surfaces and shortcuts.</p>
+          </article>
+          <article class="card">
+            <h3>Shortcuts start page</h3>
+            <p>Frequent sites and manually added shortcuts live in one compact, reorderable grid.</p>
+          </article>
+          <article class="card">
+            <h3>Arabic and RTL</h3>
+            <p>The interface supports Arabic and right-to-left layouts alongside English.</p>
+          </article>
+          <article class="card">
+            <h3>Reading mode and downloads</h3>
+            <p>Read long pages in a calmer view and manage downloads without leaving the browser.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="devtools">
+      <div class="wrap">
+        <h2>Debug on the device where the problem happens.</h2>
+        <div class="split">
+          <div class="panel">
+            <h3>Inspect the page</h3>
+            <ul>
+              <li>Read console output and evaluate JavaScript.</li>
+              <li>Follow network requests and inspect failures.</li>
+              <li>Select elements and examine the live DOM.</li>
+              <li>Use debugger and performance views while testing.</li>
+            </ul>
+          </div>
+          <div class="panel" lang="ar" dir="rtl">
+            <h3>أدوات للمطورين على الهاتف</h3>
+            <p>افتح وحدة التحكم، راقب طلبات الشبكة، افحص عناصر الصفحة، واستخدم أدوات التصحيح والأداء من داخل المتصفح نفسه.</p>
+            <p>كل المميزات مفتوحة للجميع، بدون نسخة مدفوعة وبدون قفل للمميزات.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="wrap">
+        <h2>Privacy, stated plainly.</h2>
+        <div class="split">
+          <div class="panel">
+            <h3>What DevGo uses</h3>
+            <p>DevGo uses a Cloudflare-hosted backend for remote configuration and consent-gated telemetry. Firebase App Check helps protect backend registration requests. Private-tab activity is kept out of normal browsing surfaces and telemetry.</p>
+            <p><a href="privacy.html">Read the DevGo privacy policy draft</a></p>
+          </div>
+          <div class="panel">
+            <h3>Advertising disclosure</h3>
+            <p>DevGo embeds the Start.io SDK and shows Start.io native ad cards on the start page. Ads are not shown in private tabs.</p>
+            <p><a href="https://www.start.io/policy/privacy-policy-site/" rel="noopener">Read Start.io's privacy policy</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="languages">
+      <div class="wrap">
+        <h2>DevGo in more languages</h2>
+        <p class="section-lede">English and Arabic are primary, and the app interface itself is in English and Arabic. The following machine-assisted translation drafts should receive owner or native-speaker review before being presented as final localized copy.</p>
+        <div class="language-grid">
+          <article class="card language-card" lang="es">
+            <h3>DevGo es el navegador Android con herramientas de desarrollo reales.</h3>
+            <p>Inspecciona y depura sitios web desde tu teléfono con Consola, Red, Elementos, Depurador y Rendimiento, además de Shield, pestañas privadas y modo de lectura.</p>
+            <p><strong>La interfaz de la aplicación está en inglés y árabe.</strong></p>
+            <details><summary>¿Puedo inspeccionar la consola y la red en Android?</summary><p>Sí. DevGo integra herramientas de Consola y Red en el navegador para revisar la página directamente en tu teléfono.</p></details>
+          </article>
+          <article class="card language-card" lang="pt-BR">
+            <h3>DevGo é o navegador Android com ferramentas de desenvolvedor reais.</h3>
+            <p>Inspecione e depure sites pelo telefone com Console, Rede, Elementos, Depurador e Desempenho, além de Shield, guias privadas e modo de leitura.</p>
+            <p><strong>A interface do aplicativo está em inglês e árabe.</strong></p>
+            <details><summary>Posso inspecionar o console e a rede no Android?</summary><p>Sim. O DevGo integra ferramentas de Console e Rede ao navegador para examinar a página diretamente no telefone.</p></details>
+          </article>
+          <article class="card language-card" lang="fr">
+            <h3>DevGo est le navigateur Android avec de vrais outils de développement.</h3>
+            <p>Inspectez et déboguez les sites depuis votre téléphone avec Console, Réseau, Éléments, Débogueur et Performances, ainsi que Shield, onglets privés et mode lecture.</p>
+            <p><strong>L'interface de l'application est en anglais et en arabe.</strong></p>
+            <details><summary>Puis-je inspecter la console et le réseau sur Android ?</summary><p>Oui. DevGo intègre les outils Console et Réseau au navigateur pour examiner la page directement sur votre téléphone.</p></details>
+          </article>
+          <article class="card language-card" lang="de">
+            <h3>DevGo ist der Android-Browser mit echten Entwicklertools.</h3>
+            <p>Inspiziere und debugge Websites auf deinem Telefon mit Konsole, Netzwerk, Elementen, Debugger und Leistung sowie Shield, privaten Tabs und Lesemodus.</p>
+            <p><strong>Die App-Oberfläche ist auf Englisch und Arabisch.</strong></p>
+            <details><summary>Kann ich Konsole und Netzwerk auf Android inspizieren?</summary><p>Ja. DevGo integriert Konsolen- und Netzwerktools in den Browser, damit du die Seite direkt auf deinem Telefon prüfen kannst.</p></details>
+          </article>
+          <article class="card language-card" lang="hi">
+            <h3>DevGo वास्तविक डेवलपर टूल्स वाला Android ब्राउज़र है।</h3>
+            <p>Console, Network, Elements, Debugger और Performance के साथ अपने फ़ोन से वेबसाइटों की जाँच और डिबगिंग करें। साथ में Shield, निजी टैब और रीडिंग मोड भी हैं।</p>
+            <p><strong>ऐप का इंटरफ़ेस अंग्रेज़ी और अरबी में है।</strong></p>
+            <details><summary>क्या मैं Android पर कंसोल और नेटवर्क की जाँच कर सकता हूँ?</summary><p>हाँ। DevGo ब्राउज़र में Console और Network टूल्स शामिल करता है ताकि आप सीधे अपने फ़ोन पर पेज की जाँच कर सकें।</p></details>
+          </article>
+          <article class="card language-card" lang="id">
+            <h3>DevGo adalah browser Android dengan alat pengembang sungguhan.</h3>
+            <p>Periksa dan debug situs web dari ponsel Anda dengan Console, Network, Elements, Debugger, dan Performance, ditambah Shield, tab pribadi, dan mode baca.</p>
+            <p><strong>Antarmuka aplikasi tersedia dalam bahasa Inggris dan Arab.</strong></p>
+            <details><summary>Bisakah saya memeriksa konsol dan jaringan di Android?</summary><p>Bisa. DevGo mengintegrasikan alat Console dan Network ke browser agar Anda dapat memeriksa halaman langsung di ponsel.</p></details>
+          </article>
+          <article class="card language-card" lang="tr">
+            <h3>DevGo, gerçek geliştirici araçlarına sahip Android tarayıcısıdır.</h3>
+            <p>Konsol, Ağ, Öğeler, Hata Ayıklayıcı ve Performans araçlarıyla web sitelerini telefonunuzdan inceleyin ve hatalarını ayıklayın. Shield, gizli sekmeler ve okuma modu da dahildir.</p>
+            <p><strong>Uygulama arayüzü İngilizce ve Arapçadır.</strong></p>
+            <details><summary>Android'de konsolu ve ağı inceleyebilir miyim?</summary><p>Evet. DevGo, sayfayı doğrudan telefonunuzda inceleyebilmeniz için Konsol ve Ağ araçlarını tarayıcıya entegre eder.</p></details>
+          </article>
+          <article class="card language-card" lang="zh-CN">
+            <h3>DevGo 是带有真实开发者工具的 Android 浏览器。</h3>
+            <p>使用控制台、网络、元素、调试器和性能工具在手机上检查和调试网站，并使用 Shield、私密标签页和阅读模式。</p>
+            <p><strong>应用界面为英文和阿拉伯文。</strong></p>
+            <details><summary>我可以在 Android 上检查控制台和网络吗？</summary><p>可以。DevGo 将控制台和网络工具集成到浏览器中，可直接在手机上检查页面。</p></details>
+          </article>
+          <article class="card language-card" lang="ru">
+            <h3>DevGo — браузер Android с настоящими инструментами разработчика.</h3>
+            <p>Проверяйте и отлаживайте сайты на телефоне с помощью консоли, сети, элементов, отладчика и производительности, а также Shield, приватных вкладок и режима чтения.</p>
+            <p><strong>Интерфейс приложения — на английском и арабском языках.</strong></p>
+            <details><summary>Можно ли проверять консоль и сеть на Android?</summary><p>Да. DevGo встраивает инструменты консоли и сети в браузер для проверки страницы прямо на телефоне.</p></details>
+          </article>
+          <article class="card language-card" lang="fa" dir="rtl">
+            <h3>DevGo مرورگر اندروید با ابزارهای واقعی توسعه‌دهنده است.</h3>
+            <p>با کنسول، شبکه، عناصر، اشکال‌زدا و عملکرد، وب‌سایت‌ها را روی تلفن بررسی و اشکال‌زدایی کنید؛ Shield، زبانه خصوصی و حالت مطالعه نیز وجود دارد.</p>
+            <p><strong>رابط کاربری برنامه به زبان‌های انگلیسی و عربی است.</strong></p>
+            <details><summary>آیا می‌توانم کنسول و شبکه را در اندروید بررسی کنم؟</summary><p>بله. DevGo ابزارهای کنسول و شبکه را در مرورگر یکپارچه می‌کند تا صفحه را مستقیم روی تلفن بررسی کنید.</p></details>
+          </article>
+          <article class="card language-card" lang="bn">
+            <h3>DevGo হলো প্রকৃত ডেভেলপার টুলসসহ Android ব্রাউজার।</h3>
+            <p>Console, Network, Elements, Debugger ও Performance দিয়ে ফোনে ওয়েবসাইট পরীক্ষা ও ডিবাগ করুন; Shield, ব্যক্তিগত ট্যাব ও রিডিং মোডও রয়েছে।</p>
+            <p><strong>অ্যাপের ইন্টারফেস ইংরেজি ও আরবি ভাষায়।</strong></p>
+            <details><summary>আমি কি Android-এ কনসোল ও নেটওয়ার্ক পরীক্ষা করতে পারি?</summary><p>হ্যাঁ। DevGo ব্রাউজারে Console ও Network টুলস যুক্ত করে, যাতে সরাসরি ফোনে পেজ পরীক্ষা করা যায়।</p></details>
+          </article>
+          <article class="card language-card" lang="ur" dir="rtl">
+            <h3>DevGo حقیقی ڈویلپر ٹولز والا Android براؤزر ہے۔</h3>
+            <p>Console، Network، Elements، Debugger اور Performance سے فون پر ویب سائٹس کا معائنہ اور ڈیبگ کریں؛ Shield، نجی ٹیبز اور ریڈنگ موڈ بھی شامل ہیں۔</p>
+            <p><strong>ایپ کا انٹرفیس انگریزی اور عربی میں ہے۔</strong></p>
+            <details><summary>کیا میں Android پر کنسول اور نیٹ ورک چیک کر سکتا ہوں؟</summary><p>جی ہاں۔ DevGo براؤزر میں Console اور Network ٹولز شامل کرتا ہے تاکہ صفحہ براہِ راست فون پر چیک کیا جا سکے۔</p></details>
+          </article>
+          <article class="card language-card" lang="ja">
+            <h3>DevGo は本物の開発者ツールを備えた Android ブラウザです。</h3>
+            <p>コンソール、ネットワーク、要素、デバッガー、パフォーマンスでスマートフォンから Web サイトを検査・デバッグできます。Shield、プライベートタブ、リーダーモードも備えています。</p>
+            <p><strong>アプリのインターフェースは英語とアラビア語です。</strong></p>
+            <details><summary>Android でコンソールとネットワークを検査できますか？</summary><p>はい。DevGo はコンソールとネットワークのツールをブラウザに統合し、スマートフォンで直接ページを検査できます。</p></details>
+          </article>
+          <article class="card language-card" lang="ko">
+            <h3>DevGo는 실제 개발자 도구를 갖춘 Android 브라우저입니다.</h3>
+            <p>콘솔, 네트워크, 요소, 디버거, 성능 도구로 휴대폰에서 웹사이트를 검사하고 디버그하세요. Shield, 비공개 탭, 읽기 모드도 포함됩니다.</p>
+            <p><strong>앱 인터페이스는 영어와 아랍어입니다.</strong></p>
+            <details><summary>Android에서 콘솔과 네트워크를 검사할 수 있나요?</summary><p>네. DevGo는 콘솔과 네트워크 도구를 브라우저에 통합해 휴대폰에서 직접 페이지를 검사할 수 있습니다.</p></details>
+          </article>
+          <article class="card language-card" lang="vi">
+            <h3>DevGo là trình duyệt Android với công cụ nhà phát triển thực sự.</h3>
+            <p>Kiểm tra và gỡ lỗi trang web trên điện thoại bằng Console, Network, Elements, Debugger và Performance, cùng Shield, tab riêng tư và chế độ đọc.</p>
+            <p><strong>Giao diện ứng dụng bằng tiếng Anh và tiếng Ả Rập.</strong></p>
+            <details><summary>Tôi có thể kiểm tra console và mạng trên Android không?</summary><p>Có. DevGo tích hợp công cụ Console và Network vào trình duyệt để kiểm tra trang trực tiếp trên điện thoại.</p></details>
+          </article>
+          <article class="card language-card" lang="it">
+            <h3>DevGo è il browser Android con veri strumenti per sviluppatori.</h3>
+            <p>Ispeziona e correggi siti Web sul telefono con Console, Rete, Elementi, Debugger e Prestazioni, oltre a Shield, schede private e modalità lettura.</p>
+            <p><strong>L'interfaccia dell'app è in inglese e arabo.</strong></p>
+            <details><summary>Posso ispezionare console e rete su Android?</summary><p>Sì. DevGo integra gli strumenti Console e Rete nel browser per esaminare la pagina direttamente sul telefono.</p></details>
+          </article>
+          <article class="card language-card" lang="th">
+            <h3>DevGo คือเบราว์เซอร์ Android ที่มีเครื่องมือสำหรับนักพัฒนาจริง</h3>
+            <p>ตรวจสอบและแก้ไขข้อผิดพลาดของเว็บไซต์บนโทรศัพท์ด้วย Console, Network, Elements, Debugger และ Performance พร้อม Shield แท็บส่วนตัว และโหมดอ่าน</p>
+            <p><strong>อินเทอร์เฟซของแอปเป็นภาษาอังกฤษและภาษาอาหรับ</strong></p>
+            <details><summary>ฉันตรวจสอบคอนโซลและเครือข่ายบน Android ได้หรือไม่?</summary><p>ได้ DevGo รวมเครื่องมือ Console และ Network ไว้ในเบราว์เซอร์เพื่อตรวจสอบหน้าโดยตรงบนโทรศัพท์</p></details>
+          </article>
+          <article class="card language-card" lang="pl">
+            <h3>DevGo to przeglądarka Android z prawdziwymi narzędziami deweloperskimi.</h3>
+            <p>Sprawdzaj i debuguj witryny na telefonie za pomocą konsoli, sieci, elementów, debuggera i wydajności, a także Shield, kart prywatnych i trybu czytania.</p>
+            <p><strong>Interfejs aplikacji jest w języku angielskim i arabskim.</strong></p>
+            <details><summary>Czy mogę sprawdzać konsolę i sieć na Androidzie?</summary><p>Tak. DevGo integruje narzędzia konsoli i sieci z przeglądarką, aby sprawdzać stronę bezpośrednio na telefonie.</p></details>
+          </article>
+          <article class="card language-card" lang="nl">
+            <h3>DevGo is de Android-browser met echte ontwikkelaarstools.</h3>
+            <p>Inspecteer en debug websites op je telefoon met Console, Netwerk, Elementen, Debugger en Prestaties, plus Shield, privétabbladen en leesmodus.</p>
+            <p><strong>De app-interface is in het Engels en Arabisch.</strong></p>
+            <details><summary>Kan ik console en netwerk inspecteren op Android?</summary><p>Ja. DevGo integreert console- en netwerktools in de browser om de pagina direct op je telefoon te inspecteren.</p></details>
+          </article>
+          <article class="card language-card" lang="uk">
+            <h3>DevGo — браузер Android зі справжніми інструментами розробника.</h3>
+            <p>Перевіряйте й налагоджуйте сайти на телефоні за допомогою консолі, мережі, елементів, налагоджувача та продуктивності, а також Shield, приватних вкладок і режиму читання.</p>
+            <p><strong>Інтерфейс застосунку — англійською та арабською мовами.</strong></p>
+            <details><summary>Чи можна перевіряти консоль і мережу на Android?</summary><p>Так. DevGo вбудовує інструменти консолі й мережі в браузер для перевірки сторінки безпосередньо на телефоні.</p></details>
+          </article>
+          <article class="card language-card" lang="ta">
+            <h3>DevGo என்பது உண்மையான டெவலப்பர் கருவிகளைக் கொண்ட Android உலாவி.</h3>
+            <p>Console, Network, Elements, Debugger மற்றும் Performance மூலம் தொலைபேசியில் இணையதளங்களை ஆய்வு செய்து பிழை திருத்துங்கள்; Shield, தனிப்பட்ட தாவல்கள் மற்றும் வாசிப்பு முறையும் உள்ளன.</p>
+            <p><strong>செயலியின் இடைமுகம் ஆங்கிலம் மற்றும் அரபு மொழிகளில் உள்ளது.</strong></p>
+            <details><summary>Android-இல் கன்சோல் மற்றும் நெட்வொர்க்கை ஆய்வு செய்ய முடியுமா?</summary><p>ஆம். DevGo உலாவியில் Console மற்றும் Network கருவிகளை ஒருங்கிணைத்து, தொலைபேசியில் நேரடியாகப் பக்கத்தை ஆய்வு செய்ய உதவுகிறது.</p></details>
+          </article>
+          <article class="card language-card" lang="te">
+            <h3>DevGo నిజమైన డెవలపర్ టూల్స్ ఉన్న Android బ్రౌజర్.</h3>
+            <p>Console, Network, Elements, Debugger మరియు Performanceతో ఫోన్‌లో వెబ్‌సైట్‌లను పరిశీలించి డీబగ్ చేయండి; Shield, ప్రైవేట్ ట్యాబ్‌లు మరియు రీడింగ్ మోడ్ కూడా ఉన్నాయి.</p>
+            <p><strong>యాప్ ఇంటర్‌ఫేస్ ఇంగ్లీష్ మరియు అరబిక్ భాషల్లో ఉంది.</strong></p>
+            <details><summary>Androidలో కన్సోల్ మరియు నెట్‌వర్క్‌ను పరిశీలించగలనా?</summary><p>అవును. DevGo బ్రౌజర్‌లో Console మరియు Network టూల్స్‌ను సమీకరించి, ఫోన్‌లో నేరుగా పేజీని పరిశీలించడానికి వీలు కల్పిస్తుంది.</p></details>
+          </article>
+          <article class="card language-card" lang="mr">
+            <h3>DevGo हा खऱ्या डेव्हलपर टूल्ससह Android ब्राउझर आहे.</h3>
+            <p>Console, Network, Elements, Debugger आणि Performance सह फोनवर वेबसाइट तपासा आणि डीबग करा; Shield, खाजगी टॅब आणि रीडिंग मोडही आहेत.</p>
+            <p><strong>अॅपचा इंटरफेस इंग्रजी आणि अरबी भाषेत आहे.</strong></p>
+            <details><summary>मी Android वर कन्सोल आणि नेटवर्क तपासू शकतो का?</summary><p>होय. DevGo ब्राउझरमध्ये Console आणि Network टूल्स एकत्रित करतो, त्यामुळे फोनवर थेट पेज तपासता येते.</p></details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is the best Android browser with DevTools?</summary>
+            <p>That depends on what you need. DevGo is built specifically for people who want real developer tools inside an Android browser — Console, Network, Elements, Debugger, and Performance — instead of treating inspection as an afterthought.</p>
+          </details>
+          <details>
+            <summary>Can I inspect a website's console and network requests on Android?</summary>
+            <p>Yes. DevGo includes Console and Network tools in the browser so you can inspect page output and requests directly on your phone.</p>
+          </details>
+          <details>
+            <summary>Does DevGo have a paid Pro tier?</summary>
+            <p>No. DevGo's features, including DevTools, are open to everyone. The app is supported by Start.io native ad cards on the start page.</p>
+          </details>
+          <details>
+            <summary>Does DevGo support Arabic and RTL?</summary>
+            <p>Yes. DevGo supports Arabic interface text and right-to-left layouts.</p>
+          </details>
+          <details>
+            <summary>Are ads shown in private tabs?</summary>
+            <p>No. Start.io ad cards appear on the normal start page, not in private tabs.</p>
+          </details>
+          <details>
+            <summary>Where can I download DevGo?</summary>
+            <p>Release builds are intended to be published through GitHub Releases. Use the download button above when the owner has published and made the release accessible.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div><strong>DevGo</strong><br>DevGo is the Android browser with real developer tools.</div>
+      <div lang="ar" dir="rtl">DevGo متصفح أندرويد بأدوات مطور حقيقية.</div>
+      <div><a href="privacy.html">Privacy</a> · <a href="https://github.com/HassenAhmed/DevGo/releases/latest">GitHub Releases</a></div>
+    </div>
+  </footer>
+</body>
+</html>
