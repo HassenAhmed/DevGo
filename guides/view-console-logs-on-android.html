@@ -105,6 +105,7 @@ body>nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(17,17,17
 .article ul.guides li{margin:0}
 .article ul.guides li a{font-size:20px}
 /* arabic section */
+.ar[hidden]{display:none!important}
 .ar{direction:rtl;text-align:right;background:var(--navy);color:#fff;border-radius:var(--r);padding:30px 32px;margin:44px 0 0}
 .ar h2{color:#fff;margin-top:0}
 .ar p{color:rgba(255,255,255,.88)}
@@ -172,6 +173,13 @@ footer{overflow:hidden}
  .fgrid{gap:32px 20px}
  .guides li a.gtile{padding:20px}
 }
+
+/* ---- design review 2026-12-12 ---- */
+.rv{opacity:1!important;transform:none!important}
+.article .toc{background:#fff;border:1px solid rgba(17,17,17,.07);border-radius:var(--r);padding:22px 26px;margin:0 0 22px}
+.article .toc ol{margin:0;padding-inline-start:20px;display:grid;gap:9px}
+.article .toc a{text-decoration:none}
+.article .toc a:hover{text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -217,7 +225,7 @@ footer{overflow:hidden}
 <a class="btn btn-ghost" href="https://devgobrowser.com/" data-g="g055">Official website</a></div>
 <h2 data-g="g056">Frequently asked questions</h2>
 <h3 data-g="g108">How do I see JavaScript errors on my Android phone?</h3><p data-g="g109">Open the page in DevGo, open the DevTools panel from the browser menu, and switch to Console. Logs, warnings, and uncaught errors for the page appear on the phone itself, with no laptop needed.</p><h3 data-g="g110">Can Chrome for Android show the console?</h3><p data-g="g111">Not on the device. Chrome for Android has no built-in DevTools panel; the console is only visible through remote debugging from a computer.</p><h3 data-g="g112">Why is DevTools unavailable in private tabs?</h3><p data-g="g113">By design: private tabs do not save history or site data, and the DevTools bridge is disabled there so private activity stays isolated.</p>
-<section class="ar" lang="ar"><h2>عرض سجلات الكونسول على أندرويد</h2><p>لو صفحة بتتكسر على الموبايل ومحتاج تشوف خطأ الجافاسكريبت، كروم على أندرويد مش هيوريهولك على الجهاز نفسه. في DevGo افتح الصفحة في تبويب عادي، افتح لوحة أدوات المطوّر، وادخل على Console: هتشوف السجلات والتحذيرات والأخطاء وهي بتحصل، من غير لابتوب ولا كابل. وبعدها كمّل في Elements أو Network عشان توصل لسبب المشكلة.</p></section>
+<section class="ar" lang="ar" dir="rtl" hidden aria-hidden="true"><h2>عرض سجلات الكونسول على أندرويد</h2><p>لو صفحة بتتكسر على الموبايل ومحتاج تشوف خطأ الجافاسكريبت، كروم على أندرويد مش هيوريهولك على الجهاز نفسه. في DevGo افتح الصفحة في تبويب عادي، افتح لوحة أدوات المطوّر، وادخل على Console: هتشوف السجلات والتحذيرات والأخطاء وهي بتحصل، من غير لابتوب ولا كابل. وبعدها كمّل في Elements أو Network عشان توصل لسبب المشكلة.</p></section>
 <h2 data-g="g063">More guides</h2>
 <ul class="guides"><li data-g="g091"><a class="gtile" href="inspect-element-on-android.html"><strong>How to inspect element on Android</strong><span class="muted">Inspect element on Android directly on your phone: open the Elements panel in DevGo to browse the DOM, check attributes and computed styles, with no laptop or USB debugging.</span><span class="garrow" aria-hidden="true">&rarr;</span></a></li><li data-g="g064"><a class="gtile" href="android-browser-with-devtools.html"><strong>An Android browser with real DevTools</strong><span class="muted">Looking for an Android browser with DevTools? DevGo puts Console, Network, Elements, Debugger and Performance panels on the phone itself — free, no laptop, no Pro tier.</span><span class="garrow" aria-hidden="true">&rarr;</span></a></li><li data-g="g066"><a class="gtile" href="view-page-source-on-android.html"><strong>How to view page source on Android</strong><span class="muted">View page source on Android three ways: the view-source trick, Chrome remote debugging, and DevGo’s on-device Sources and Elements panels for the live DOM.</span><span class="garrow" aria-hidden="true">&rarr;</span></a></li></ul>
 </div></div></section></main>

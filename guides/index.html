@@ -102,6 +102,7 @@ body>nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(17,17,17
 .article ul.guides li{margin:0}
 .article ul.guides li a{font-size:20px}
 /* arabic section */
+.ar[hidden]{display:none!important}
 .ar{direction:rtl;text-align:right;background:var(--navy);color:#fff;border-radius:var(--r);padding:30px 32px;margin:44px 0 0}
 .ar h2{color:#fff;margin-top:0}
 .ar p{color:rgba(255,255,255,.88)}
@@ -169,6 +170,13 @@ footer{overflow:hidden}
  .fgrid{gap:32px 20px}
  .guides li a.gtile{padding:20px}
 }
+
+/* ---- design review 2026-12-12 ---- */
+.rv{opacity:1!important;transform:none!important}
+.article .toc{background:#fff;border:1px solid rgba(17,17,17,.07);border-radius:var(--r);padding:22px 26px;margin:0 0 22px}
+.article .toc ol{margin:0;padding-inline-start:20px;display:grid;gap:9px}
+.article .toc a{text-decoration:none}
+.article .toc a:hover{text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -190,7 +198,7 @@ footer{overflow:hidden}
 </div></header>
 <main><section class="paper"><div class="wrap"><div class="article">
 <ul class="guides"><li data-g="g011"><a class="gtile" href="inspect-element-on-android.html"><strong>How to inspect element on Android</strong><span class="muted">Inspect element on Android directly on your phone: open the Elements panel in DevGo to browse the DOM, check attributes and computed styles, with no laptop or USB debugging.</span><span class="garrow" aria-hidden="true">&rarr;</span></a></li><li data-g="g012"><a class="gtile" href="android-browser-with-devtools.html"><strong>An Android browser with real DevTools</strong><span class="muted">Looking for an Android browser with DevTools? DevGo puts Console, Network, Elements, Debugger and Performance panels on the phone itself — free, no laptop, no Pro tier.</span><span class="garrow" aria-hidden="true">&rarr;</span></a></li><li data-g="g013"><a class="gtile" href="view-console-logs-on-android.html"><strong>How to view console logs on Android</strong><span class="muted">See JavaScript console logs and errors on Android without a laptop: DevGo’s on-device Console panel shows the messages the page produces, right on your phone.</span><span class="garrow" aria-hidden="true">&rarr;</span></a></li><li data-g="g014"><a class="gtile" href="view-page-source-on-android.html"><strong>How to view page source on Android</strong><span class="muted">View page source on Android three ways: the view-source trick, Chrome remote debugging, and DevGo’s on-device Sources and Elements panels for the live DOM.</span><span class="garrow" aria-hidden="true">&rarr;</span></a></li></ul>
-<section class="ar" lang="ar"><h2>أدلة DevGo</h2><p>أدلة عملية لتصحيح الويب على أندرويد من الموبايل نفسه: فحص العناصر، سجلات الكونسول، مصدر الصفحة، واختيار متصفح بأدوات مطوّر حقيقية.</p></section>
+<section class="ar" lang="ar" dir="rtl" hidden aria-hidden="true"><h2>أدلة DevGo</h2><p>أدلة عملية لتصحيح الويب على أندرويد من الموبايل نفسه: فحص العناصر، سجلات الكونسول، مصدر الصفحة، واختيار متصفح بأدوات مطوّر حقيقية.</p></section>
 </div></div></section></main>
 <footer>
   <div class="wrap">
