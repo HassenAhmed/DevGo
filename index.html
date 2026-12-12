@@ -37,8 +37,7 @@ window.DG_I18N={langs:LANGS,avail:AVAIL,initial:l,dir:dir,tag:tag};
 })();
 </script>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://googleads.g.doubleclick.net https://fundingchoicesmessages.google.com; style-src 'unsafe-inline' https://fonts.googleapis.com https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://pagead2.googlesyndication.com https://www.googletagmanager.com https://fundingchoicesmessages.google.com; connect-src https://api.github.com https://devgo-cloud.hassen-ahmed5238.workers.dev https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://fundingchoicesmessages.google.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com; object-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7919072892802514"
-     crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7919072892802514"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4MLMG0L520"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4MLMG0L520',{send_page_view:false});</script>
 <meta name="referrer" content="no-referrer">
@@ -1365,7 +1364,6 @@ padding: <span class="c-ok">12px 20px</span>   border-radius: <span class="c-ok"
     try{
       var url='https://devgo-cloud.hassen-ahmed5238.workers.dev/v1/site-visit';
       var body=JSON.stringify({page:page});
-      if(navigator.sendBeacon&&navigator.sendBeacon(url,new Blob([body],{type:'application/json'})))return;
       if(typeof fetch==='function')fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true,credentials:'omit',referrerPolicy:'origin',cache:'no-store'}).catch(function(){});
     }catch(e){}
   }
