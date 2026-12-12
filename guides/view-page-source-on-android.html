@@ -7,6 +7,30 @@
 <title>How to View Page Source on Android — DevGo</title>
 <meta name="description" content="View page source on Android three ways: the view-source trick, Chrome remote debugging, and DevGo’s on-device Sources and Elements panels for the live DOM.">
 <link rel="canonical" href="https://devgobrowser.com/guides/view-page-source-on-android.html">
+<!-- hreflang: one distinct ?lang= URL per language version (22) + x-default -->
+<link rel="alternate" hreflang="en" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=en">
+<link rel="alternate" hreflang="ar" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=ar">
+<link rel="alternate" hreflang="es" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=es">
+<link rel="alternate" hreflang="fr" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=fr">
+<link rel="alternate" hreflang="de" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=de">
+<link rel="alternate" hreflang="pt-BR" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=pt">
+<link rel="alternate" hreflang="zh-Hans" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=zh">
+<link rel="alternate" hreflang="hi" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=hi">
+<link rel="alternate" hreflang="ja" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=ko">
+<link rel="alternate" hreflang="ru" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=ru">
+<link rel="alternate" hreflang="tr" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=tr">
+<link rel="alternate" hreflang="id" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=id">
+<link rel="alternate" hreflang="ur" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=ur">
+<link rel="alternate" hreflang="bn" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=bn">
+<link rel="alternate" hreflang="it" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=it">
+<link rel="alternate" hreflang="nl" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=nl">
+<link rel="alternate" hreflang="sv" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=sv">
+<link rel="alternate" hreflang="pl" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=pl">
+<link rel="alternate" hreflang="el" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=el">
+<link rel="alternate" hreflang="ro" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=ro">
+<link rel="alternate" hreflang="cs" href="https://devgobrowser.com/guides/view-page-source-on-android.html?lang=cs">
+<link rel="alternate" hreflang="x-default" href="https://devgobrowser.com/guides/view-page-source-on-android.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DevGo">
 <meta property="og:title" content="How to View Page Source on Android — DevGo">
@@ -253,7 +277,8 @@ var TITLE_KEY="g004";
 function has(c){return LANGS.some(function(x){return x[0]===c})}
 function meta(c){for(var i=0;i<LANGS.length;i++)if(LANGS[i][0]===c)return LANGS[i];return LANGS[0]}
 function initial(){
-  var l=null;try{l=localStorage.getItem('devgo-lang')}catch(e){}
+  var l=null;try{var q=new URLSearchParams(location.search).get('lang');if(q){q=String(q).toLowerCase();var qc=q.split('-')[0];if(qc==='in')qc='id';if(!(qc==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(q)&&!/(^|-)hans(-|$)/.test(q))&&has(qc)){l=qc;try{localStorage.setItem('devgo-lang',l)}catch(e){}var setCanon=function(){var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href=cn.href.split('?')[0]+'?lang='+l};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setCanon);else setCanon();}}}catch(e){}
+if(!l){try{l=localStorage.getItem('devgo-lang')}catch(e){}}
   if(!has(l)){l='en';var nl=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
     for(var i=0;i<nl.length;i++){var tg=String(nl[i]).toLowerCase(),c=tg.split('-')[0];if(c==='in')c='id';
       if(c==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(tg)&&!/(^|-)hans(-|$)/.test(tg))continue;
