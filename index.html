@@ -24,8 +24,8 @@ var LANGS=[['en','English','ltr'],['ar','العربية','rtl'],['es','Español'
 var AVAIL=['en', 'ar', 'es', 'fr', 'de', 'pt', 'zh', 'hi', 'ja', 'ko', 'ru', 'tr', 'id', 'ur', 'bn', 'it', 'nl', 'sv', 'pl', 'el', 'ro', 'cs'];
 function has(c){return AVAIL.indexOf(c)>-1}
 function dir(c){for(var i=0;i<LANGS.length;i++)if(LANGS[i][0]===c)return LANGS[i][2];return 'ltr'}
-var l=null;try{var q=new URLSearchParams(location.search).get('lang');if(q){q=String(q).toLowerCase();var qc=q.split('-')[0];if(qc==='in')qc='id';if(!(qc==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(q)&&!/(^|-)hans(-|$)/.test(q))&&has(qc)){l=qc;try{localStorage.setItem('devgo-lang',l)}catch(e){}var setCanon=function(){var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href=cn.href.split('?')[0]+'?lang='+l};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setCanon);else setCanon();}}}catch(e){}
-if(!l){try{l=localStorage.getItem('devgo-lang')}catch(e){}}
+var l=null;try{var q=new URLSearchParams(location.search).get('lang');if(q){q=String(q).toLowerCase();var qc=q.split('-')[0];if(qc==='in')qc='id';if(!(qc==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(q)&&!/(^|-)hans(-|$)/.test(q))&&has(qc)){l=qc;try{sessionStorage.setItem('devgo-lang-session',l)}catch(e){}var setCanon=function(){var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href=cn.href.split('?')[0]+'?lang='+l};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setCanon);else setCanon();}}}catch(e){}
+if(!l){try{l=sessionStorage.getItem('devgo-lang-session')}catch(e){}if(!has(l)){l=null;try{l=localStorage.getItem('devgo-lang')}catch(e){}}}
 if(!has(l)){l='en';var nl=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
 for(var i=0;i<nl.length;i++){var tg=String(nl[i]).toLowerCase(),c=tg.split('-')[0];if(c==='in')c='id';
 /* zh: only Simplified is available. zh-Hant / zh-TW / zh-HK / zh-MO are NOT mapped to it (they fall through to the next language or English). */
@@ -1297,7 +1297,7 @@ padding: <span class="c-ok">12px 20px</span>   border-radius: <span class="c-ok"
     $('#layerLabel').textContent=t.layers;
     if(metaDesc)metaDesc.setAttribute('content',d&&d.meta_description?d.meta_description:metaOrig);
     renderReleases();setTitle();
-    if(persist){try{localStorage.setItem('devgo-lang',l)}catch(e){}}
+    if(persist){try{localStorage.setItem('devgo-lang',l)}catch(e){}try{sessionStorage.removeItem('devgo-lang-session')}catch(e){}}
   }
   /* selector */
   function openMenu(open){

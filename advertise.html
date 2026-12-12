@@ -340,8 +340,8 @@ var TITLE_KEY="title";
 function has(c){return LANGS.some(function(x){return x[0]===c})}
 function meta(c){for(var i=0;i<LANGS.length;i++)if(LANGS[i][0]===c)return LANGS[i];return LANGS[0]}
 function initial(){
-  var l=null;try{var q=new URLSearchParams(location.search).get('lang');if(q){q=String(q).toLowerCase();var qc=q.split('-')[0];if(qc==='in')qc='id';if(!(qc==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(q)&&!/(^|-)hans(-|$)/.test(q))&&has(qc)){l=qc;try{localStorage.setItem('devgo-lang',l)}catch(e){}var setCanon=function(){var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href=cn.href.split('?')[0]+'?lang='+l};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setCanon);else setCanon();}}}catch(e){}
-if(!l){try{l=localStorage.getItem('devgo-lang')}catch(e){}}
+  var l=null;try{var q=new URLSearchParams(location.search).get('lang');if(q){q=String(q).toLowerCase();var qc=q.split('-')[0];if(qc==='in')qc='id';if(!(qc==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(q)&&!/(^|-)hans(-|$)/.test(q))&&has(qc)){l=qc;try{sessionStorage.setItem('devgo-lang-session',l)}catch(e){}var setCanon=function(){var cn=document.querySelector('link[rel="canonical"]');if(cn)cn.href=cn.href.split('?')[0]+'?lang='+l};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setCanon);else setCanon();}}}catch(e){}
+if(!l){try{l=sessionStorage.getItem('devgo-lang-session')}catch(e){}if(!has(l)){l=null;try{l=localStorage.getItem('devgo-lang')}catch(e){}}}
   if(!has(l)){l='en';var nl=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
     for(var i=0;i<nl.length;i++){var tg=String(nl[i]).toLowerCase(),c=tg.split('-')[0];if(c==='in')c='id';
       if(c==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(tg)&&!/(^|-)hans(-|$)/.test(tg))continue;
@@ -363,7 +363,7 @@ function apply(l,persist){
   btn.setAttribute('aria-label',LANGUAGE[l]||LANGUAGE.en);
   var burger=document.getElementById('burger');if(burger)burger.setAttribute('aria-label',MENU[l]||MENU.en);
   menu.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-lang')===l))});
-  if(persist){try{localStorage.setItem('devgo-lang',l)}catch(e){}}
+  if(persist){try{localStorage.setItem('devgo-lang',l)}catch(e){}try{sessionStorage.removeItem('devgo-lang-session')}catch(e){}}
 }
 LANGS.forEach(function(m){
   var b=document.createElement('button');b.type='button';b.setAttribute('role','option');
