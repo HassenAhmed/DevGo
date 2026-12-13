@@ -10,7 +10,7 @@
 - **Desktop mode** — real desktop user agent, client hints, and viewport applied to websites, switching both ways with automatic reload.
 - **Shortcuts start page** — frequent and manually added sites in one compact grid, with icons cached locally for instant display.
 - **Reading mode and downloads** — a calmer view for long-form pages, plus a built-in download manager.
-- **Interface language** — the app interface is in English. This website is available in 22 languages.
+- **Interface language** — the app interface is in English. This website is available in 26 languages.
 
 ## Honest limitations
 

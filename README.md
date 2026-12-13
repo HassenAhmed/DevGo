@@ -15,7 +15,7 @@ DevGo is a native Android browser with an integrated developer-tools panel for i
 - **Private tabs** — browse in private tabs without adding that activity to the normal browsing surfaces.
 - **Shortcuts start page** — frequent and manually added sites in one compact grid.
 - **Desktop mode** — real desktop user agent, client hints, and viewport applied to websites, switching both ways with automatic reload.
-- **English interface** — the app UI is in English; the official website is available in 22 languages.
+- **English interface** — the app UI is in English; the official website is available in 26 languages.
 - **Reading mode** — a calmer view for long-form pages.
 - **Downloads** — download files from the browser and manage them in the app.
 - **Everything open** — there is no Pro tier and no feature paywall. DevTools and the other features are available to everyone.
