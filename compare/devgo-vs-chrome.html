@@ -38,7 +38,7 @@
 <meta property="og:image" content="https://devgobrowser.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://devgobrowser.com/og.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://devgo-cloud.hassen-ahmed5238.workers.dev https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4MLMG0L520"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4MLMG0L520');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "DevGo vs Chrome", "description": "DevGo vs Chrome on Android: on-device DevTools, ad blocking, private tabs, desktop mode, extensions, sync, price and availability — an honest comparison.", "url": "https://devgobrowser.com/compare/devgo-vs-chrome.html", "image": "https://devgobrowser.com/og.png", "isPartOf": {"@type": "WebSite", "name": "DevGo", "url": "https://devgobrowser.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is DevGo free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no Pro tier and no feature paywall. It is supported by clearly labelled ad and sponsored cards on the start page, never in private tabs."}}, {"@type": "Question", "name": "Is DevGo on Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Download it from this website or the official GitHub releases, with a published SHA-256 for every release."}}]}]}</script>
@@ -387,6 +387,9 @@ document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){openMenu(false);btn.focus()}});
 apply(initial(),false);
 })();
+</script>
+<script>/* aggregate page-visit count: once per page load, no cookies/identifiers; silent on failure */
+(function(){if(window.__devgoVisit)return;window.__devgoVisit=1;try{if(typeof fetch==='function')fetch('https://devgo-cloud.hassen-ahmed5238.workers.dev/v1/site-visit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:'compare/devgo-vs-chrome.html'}),keepalive:true,credentials:'omit',referrerPolicy:'origin',cache:'no-store'}).catch(function(){});}catch(e){}})();
 </script>
 </body>
 </html>

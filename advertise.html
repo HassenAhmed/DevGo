@@ -36,7 +36,7 @@
 <meta property="og:url" content="https://devgobrowser.com/advertise.html">
 <meta property="og:image" content="https://devgobrowser.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://devgo-cloud.hassen-ahmed5238.workers.dev https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4MLMG0L520"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4MLMG0L520');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Advertise — DevGo", "description": "Advertise on DevGo with clearly labelled sponsored cards on the start page. Contact us for current rates and availability — no disguised recommendations.", "url": "https://devgobrowser.com/advertise.html", "isPartOf": {"@type": "WebSite", "name": "DevGo", "url": "https://devgobrowser.com/"}}</script>
@@ -381,6 +381,9 @@ document.addEventListener('click',function(e){if(!menu.hidden&&!menu.contains(e.
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){openMenu(false);btn.focus()}});
 apply(initial(),false);
 })();
+</script>
+<script>/* aggregate page-visit count: once per page load, no cookies/identifiers; silent on failure */
+(function(){if(window.__devgoVisit)return;window.__devgoVisit=1;try{if(typeof fetch==='function')fetch('https://devgo-cloud.hassen-ahmed5238.workers.dev/v1/site-visit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:'advertise.html'}),keepalive:true,credentials:'omit',referrerPolicy:'origin',cache:'no-store'}).catch(function(){});}catch(e){}})();
 </script>
 </body>
 </html>
