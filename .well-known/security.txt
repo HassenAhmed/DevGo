@@ -1,4 +1,4 @@
 Contact: mailto:support@devgobrowser.com
-Policy: https://github.com/HassenAhmed/DevGo/blob/main/SECURITY.md
+Policy: https://devgobrowser.com/support.html
 Preferred-Languages: en, ar
 Canonical: https://devgobrowser.com/.well-known/security.txt
