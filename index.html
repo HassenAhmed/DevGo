@@ -36,6 +36,13 @@ var d=document.documentElement;d.lang=tag(l);d.dir=dir(l);
 window.DG_I18N={langs:LANGS,avail:AVAIL,initial:l,dir:dir,tag:tag};
 })();
 </script>
+<script>/* no-flash: pick the hash route before first paint so the footer never flashes at the top while all views are hidden; hide content until a non-en/ar dictionary is applied */
+(function(){var V=['home','privacy','terms','cookies','advertising','deletion','security','about','contact','faq','advertise','download'];
+var h=location.hash.replace(/^#\/?/,'').split('/')[0];
+var d=document.documentElement;d.dataset.route=V.indexOf(h)>-1?h:'home';
+var l=window.DG_I18N&&window.DG_I18N.initial;
+if(l&&l!=='en'&&l!=='ar'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2500)}})();
+</script>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://www.google-analytics.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://googleads.g.doubleclick.net https://fundingchoicesmessages.google.com; style-src 'unsafe-inline' https://fonts.googleapis.com https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://pagead2.googlesyndication.com https://www.googletagmanager.com https://fundingchoicesmessages.google.com; connect-src 'self' https://api.github.com https://devgo-cloud.hassen-ahmed5238.workers.dev https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://fundingchoicesmessages.google.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com; object-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'self'">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7919072892802514"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4MLMG0L520"></script>
@@ -619,7 +626,7 @@ footer{overflow:hidden}
 #backTop svg{width:22px;height:22px}
 @media(max-width:640px){#backTop{inset-inline-end:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));width:46px;height:46px}}
 a,button,summary,[role="button"],input[type="button"],input[type="submit"],input[type="checkbox"],input[type="radio"],select,label[for]{cursor:pointer}button:disabled,input:disabled{cursor:not-allowed}</style>
-<noscript><style>.view[hidden]{display:block!important}.rv{opacity:1!important;transform:none!important}[data-l="ar"]{display:none!important}</style></noscript>
+<style>/* no-flash route + language (see head script) */html{background:#111}.view{display:none}html[data-route="home"] .view[data-view="home"],html[data-route="privacy"] .view[data-view="privacy"],html[data-route="terms"] .view[data-view="terms"],html[data-route="cookies"] .view[data-view="cookies"],html[data-route="advertising"] .view[data-view="advertising"],html[data-route="deletion"] .view[data-view="deletion"],html[data-route="security"] .view[data-view="security"],html[data-route="about"] .view[data-view="about"],html[data-route="contact"] .view[data-view="contact"],html[data-route="faq"] .view[data-view="faq"],html[data-route="advertise"] .view[data-view="advertise"],html[data-route="download"] .view[data-view="download"]{display:block}html.i18n-pending body{visibility:hidden}</style> <noscript><style>.view[hidden]{display:block!important}.rv{opacity:1!important;transform:none!important}[data-l="ar"]{display:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main"><span data-l="en" data-k="u000" lang="en">Skip to content</span><span data-l="ar" lang="ar">تخطَّ إلى المحتوى</span></a>
@@ -1337,6 +1344,7 @@ padding: <span class="c-ok">12px 20px</span>   border-radius: <span class="c-ok"
     $('#layerLabel').textContent=t.layers;
     if(metaDesc)metaDesc.setAttribute('content',d&&d.meta_description?d.meta_description:metaOrig);
     renderReleases();updateAdvForm(t);setTitle();
+    document.documentElement.classList.remove('i18n-pending');
     if(persist){try{localStorage.setItem('devgo-lang',l)}catch(e){}try{sessionStorage.removeItem('devgo-lang-session')}catch(e){}}
     });
   }
@@ -1376,7 +1384,7 @@ padding: <span class="c-ok">12px 20px</span>   border-radius: <span class="c-ok"
   function route(first){
     var r=parse();
     var changed=r.v!==current||first;
-    current=r.v;
+    current=r.v;document.documentElement.dataset.route=r.v;
     $$('.view').forEach(function(v){v.hidden=v.getAttribute('data-view')!==r.v});
     $$('#links a').forEach(function(a){
       if(a.getAttribute('data-route')===r.v&&!/home/.test(a.getAttribute('href')))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');

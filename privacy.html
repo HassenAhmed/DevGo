@@ -2,6 +2,19 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
+<script>/* no-flash: resolve saved language before first paint; content stays hidden until the page script applies it (timeout fallback) */
+(function(){var AVAIL=['en','ar','es','fr','de','pt','zh','hi','ja','ko','ru','tr','id','ur','bn','it','nl','sv','pl','el','ro','cs','vi','th','uk','fa'];
+function has(c){return AVAIL.indexOf(c)>-1}
+var l=null;try{var q=new URLSearchParams(location.search).get('lang');if(q){q=String(q).toLowerCase();var qc=q.split('-')[0];if(qc==='in')qc='id';if(!(qc==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(q)&&!/(^|-)hans(-|$)/.test(q))&&has(qc))l=qc}}catch(e){}
+if(!l){try{l=sessionStorage.getItem('devgo-lang-session')}catch(e){}if(!has(l)){l=null;try{l=localStorage.getItem('devgo-lang')}catch(e){}}}
+if(!has(l)){l='en';var nl=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+for(var i=0;i<nl.length;i++){var tg=String(nl[i]).toLowerCase(),c=tg.split('-')[0];if(c==='in')c='id';
+if(c==='zh'&&/(^|-)(hant|tw|hk|mo)(-|$)/.test(tg)&&!/(^|-)hans(-|$)/.test(tg))continue;
+if(has(c)){l=c;break}}}
+var d=document.documentElement;d.lang=(l==='zh'?'zh-Hans':l);d.dir=(l==='ar'||l==='ur'||l==='fa')?'rtl':'ltr';
+if(l!=='en'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2500)}})();
+</script>
+<style>html{background:#111}html.i18n-pending body{visibility:hidden}</style>
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="viewport" content="width=device-width, initial-scale=1"> <link rel="icon" type="image/x-portable-pixmap" sizes="144x144" href="/favicon.ppm"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest">
 <title>Privacy Policy — DevGo</title>
@@ -357,6 +370,7 @@ if(!l){try{l=sessionStorage.getItem('devgo-lang-session')}catch(e){}if(!has(l)){
 }
 var btn=document.getElementById('langBtn'),menu=document.getElementById('langMenu');
 function apply(l,persist){
+  document.documentElement.classList.remove('i18n-pending');
   var m=meta(l),d=DICT[l]||DICT.en;
   document.documentElement.lang=(l==='zh'?'zh-Hans':l);
   document.documentElement.dir=m[2];
