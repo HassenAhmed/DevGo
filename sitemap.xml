@@ -100,6 +100,138 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://devgobrowser.com/guides/test-css-fix-on-android.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=sv"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=pl"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=ro"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=cs"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://devgobrowser.com/guides/test-css-fix-on-android.html?lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devgobrowser.com/guides/test-css-fix-on-android.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://devgobrowser.com/guides/check-network-requests-on-android.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=sv"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=pl"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=ro"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=cs"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://devgobrowser.com/guides/check-network-requests-on-android.html?lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devgobrowser.com/guides/check-network-requests-on-android.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://devgobrowser.com/guides/test-responsive-design-on-android.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=sv"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=pl"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=ro"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=cs"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html?lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devgobrowser.com/guides/test-responsive-design-on-android.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://devgobrowser.com/guides/debug-mobile-website-layout.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=sv"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=pl"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=el"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=ro"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=cs"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html?lang=fa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devgobrowser.com/guides/debug-mobile-website-layout.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://devgobrowser.com/guides/android-browser-with-devtools.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://devgobrowser.com/guides/android-browser-with-devtools.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://devgobrowser.com/guides/android-browser-with-devtools.html?lang=ar"/>
