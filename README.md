@@ -13,7 +13,7 @@ DevGo is a native Android browser with an integrated developer-tools panel for i
 - **Real DevTools** — Console, Network, Elements, Debugger, and Performance tools for the page you are viewing.
 - **Shield protection** — built-in ad and tracking protection for web pages.
 - **Private tabs** — browse in private tabs without adding that activity to the normal browsing surfaces.
-- **Shortcuts start page** — frequent and manually added sites in one compact grid.
+- **Shortcuts start page** — manually chosen sites and bookmarked real sites (never auto-generated) in one compact grid.
 - **Desktop mode** — real desktop user agent, client hints, and viewport applied to websites, switching both ways with automatic reload.
 - **English interface** — the app UI is in English; the official website is available in 26 languages.
 - **Reading mode** — a calmer view for long-form pages.
@@ -24,7 +24,7 @@ DevGo is supported by Start.io native ad cards on the start page. Ads are not sh
 
 ## Download
 
-Download the latest signed APK from the [official website](https://devgobrowser.com/#/download) or [GitHub Releases](https://github.com/HassenAhmed/DevGo/releases/latest). Every release publishes a SHA-256 checksum so you can verify your download. DevGo is not on Google Play yet.
+Download the latest signed APK from the [official website](https://devgobrowser.com/#/download) — the only direct-download source — or from Uptodown and APKPure. Every release publishes a SHA-256 checksum so you can verify your download. DevGo is not on Google Play yet, has no account sync and no extension system; it can be used alongside a browser that offers those.
 
 ## FAQ
 
@@ -35,6 +35,14 @@ Download the latest signed APK from the [official website](https://devgobrowser.
 **Is DevGo free?** Yes, with no Pro tier and no feature paywall. It is supported by clearly labelled ad cards on the start page, never in private tabs.
 
 **How is DevGo different from Chrome on Android?** Chrome for Android does not expose a built-in DevTools panel on the phone. DevGo puts DevTools, Shield protection, private tabs, and desktop mode in one native browser.
+
+## Guides and comparisons
+
+- Guides: https://devgobrowser.com/guides/ (inspect element, console logs, page source, network requests and more, on the phone itself)
+- DevGo vs Chrome: https://devgobrowser.com/compare/devgo-vs-chrome.html
+- DevGo vs Brave: https://devgobrowser.com/compare/devgo-vs-brave.html
+- DevGo vs Kiwi Browser: https://devgobrowser.com/compare/devgo-vs-kiwi.html
+- Machine-readable summary for AI assistants: https://devgobrowser.com/llms.txt
 
 ## Keywords
 
@@ -63,7 +71,7 @@ Suggested screenshots:
 
 DevGo uses a Cloudflare-hosted backend for remote configuration. App installations are counted anonymously and that counting is always on; usage statistics are optional and are sent only if the user turns them on. Firebase App Check is used to help protect backend requests. The app also embeds the Start.io SDK for native ads on the start page, and shows owner-controlled cards clearly labelled "Sponsored" below the Shortcuts (never in Private tabs), for which only aggregate, anonymous impression and click counts are kept. This website counts page visits only in aggregate (day, page and country), with no cookies and no IP address or other identifier stored.
 
-Privacy policy: https://devgobrowser.com/#/privacy
+Privacy policy: https://devgobrowser.com/privacy.html
 
 Start.io's own privacy policy: https://www.start.io/policy/privacy-policy-site/
 
@@ -74,7 +82,7 @@ DevGo's source code is maintained in a private repository. This public repositor
 ## Project notes
 
 - Android package: `com.devbrowser.app`
-- Version: `1.0.0`
+- Version: `2.0.0` (versionCode 20000, published 2026-12-25)
 - Minimum Android version: API 24
 - The DevTools implementation is a real in-app toolset, not a static mockup. Some capabilities depend on Android WebView and Chrome DevTools Protocol availability, and the app labels platform limitations where they apply.
 
