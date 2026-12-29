@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevTools Test Page — DevGo</title>
+<meta name="description" content="A public test page for checking DevGo on-device DevTools: Elements, Console, Network, storage and responsive viewports.">
+<link rel="canonical" href="https://devgobrowser.com/test.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+body{font-family:system-ui,sans-serif;margin:0;padding:24px;line-height:1.55;background:#111;color:#eee}
+main{max-width:720px;margin:auto}h1{font-size:28px}button{padding:10px 16px;margin:6px 6px 6px 0;border-radius:8px;border:1px solid #555;background:#222;color:#eee}
+.box{border:2px dashed #4da3ff;padding:16px;border-radius:12px;margin:16px 0}
+@media(max-width:480px){.box{border-color:#ffb84d}}
+a{color:#8ab4f8}code{background:#222;padding:2px 6px;border-radius:4px}
+</style>
+</head>
+<body>
+<main>
+<h1>DevTools test page</h1>
+<p>Open this page in DevGo and open DevTools to check each panel against known behaviour. This page is public evidence, not a screenshot: everything below really runs in your browser.</p>
+<div class="box" id="inspect-box">
+<h2>Elements / CSS</h2>
+<p id="inspect-text">Inspect this box: it has a dashed border that changes colour under 480px width. Try editing its styles live.</p>
+</div>
+<h2>Console</h2>
+<p>On load this page logs an info message, a warning and a handled error. Use the buttons to add more:</p>
+<button id="btn-log" type="button">Log a message</button>
+<button id="btn-warn" type="button">Log a warning</button>
+<button id="btn-error" type="button">Throw an error</button>
+<h2>Network</h2>
+<p>The button fetches this site's <code>llms.txt</code> and shows the result. Watch the request in the Network panel.</p>
+<button id="btn-fetch" type="button">Fetch llms.txt</button>
+<p id="fetch-result" aria-live="polite"></p>
+<h2>Storage</h2>
+<p>The button writes a cookie and a localStorage item named <code>devgo-test</code> so you can find them in the Application/storage panel.</p>
+<button id="btn-storage" type="button">Write test storage</button>
+<p id="storage-result" aria-live="polite"></p>
+<h2>Responsive</h2>
+<p>Resize with the viewport presets: the dashed box above changes border colour at 480px and below.</p>
+<p><a href="/guides/android-browser-with-devtools.html">What each DevTools panel can and cannot do</a> · <a href="/">DevGo home</a></p>
+</main>
+<script>
+console.info('DevGo test page loaded');
+console.warn('DevGo test page: deliberate warning for the Console panel');
+try { throw new Error('Deliberate handled error for the Console panel'); } catch (e) { console.error(e); }
+document.getElementById('btn-log').addEventListener('click', function(){ console.log('Button log at ' + new Date().toISOString()); });
+document.getElementById('btn-warn').addEventListener('click', function(){ console.warn('Button warning'); });
+document.getElementById('btn-error').addEventListener('click', function(){ throw new Error('Deliberate uncaught error from test page button'); });
+document.getElementById('btn-fetch').addEventListener('click', function(){
+  var out = document.getElementById('fetch-result');
+  out.textContent = 'Fetching…';
+  fetch('/llms.txt').then(function(r){ return r.text().then(function(t){ out.textContent = 'HTTP ' + r.status + ', ' + t.length + ' characters received.'; }); })
+  .catch(function(e){ out.textContent = 'Fetch failed: ' + e.message; });
+});
+document.getElementById('btn-storage').addEventListener('click', function(){
+  document.cookie = 'devgo-test=1; path=/; max-age=3600; SameSite=Lax';
+  try { localStorage.setItem('devgo-test', 'written ' + new Date().toISOString()); } catch(e) {}
+  document.getElementById('storage-result').textContent = 'Wrote cookie and localStorage item "devgo-test".';
+});
+</script>
+</body>
+</html>
