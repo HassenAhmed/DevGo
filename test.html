@@ -13,10 +13,10 @@ main{max-width:720px;margin:auto}h1{font-size:28px}button{padding:10px 16px;marg
 .box{border:2px dashed #4da3ff;padding:16px;border-radius:12px;margin:16px 0}
 @media(max-width:480px){.box{border-color:#ffb84d}}
 a{color:#8ab4f8}code{background:#222;padding:2px 6px;border-radius:4px}
-</style>
+.skip{position:absolute;left:-9999px;top:0;background:#111;color:#fff;padding:12px 16px;z-index:9999}.skip:focus{left:8px;top:8px}</style>
 </head>
-<body>
-<main>
+<body><a class="skip" href="#main">Skip to content</a>
+<main id="main">
 <h1>DevTools test page</h1>
 <p>Open this page in DevGo and open DevTools to check each panel against known behaviour. This page is public evidence, not a screenshot: everything below really runs in your browser.</p>
 <div class="box" id="inspect-box">
