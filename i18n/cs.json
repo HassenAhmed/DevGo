@@ -241,7 +241,7 @@
  "ui_main": "Hlavní",
  "ui_pageNav": "Na této stránce",
  "ui_illustration": "Ilustrace DevGo v telefonu, která ukazuje Štít blokující reklamu webu a konzoli DevTools",
- "title_home": "DevGo — Prohlížeč pro Android vytvořený pro vývojáře",
+ "title_home": "DevGo — Prohlížeč pro Android vytvořený pro vývojáře · DevTools",
  "title_privacy": "Zásady ochrany soukromí — DevGo",
  "title_terms": "Podmínky používání — DevGo",
  "title_cookies": "Cookies a místní úložiště — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Jak zobrazit záznamy konzole na Androidu",
  "u392": "Jak zobrazit zdrojový kód stránky na Androidu",
  "u393": "Kontrola síťových požadavků na Androidu",
- "u394": "Ladění webu, který na mobilu vypadá rozbitě"
+ "u394": "Ladění webu, který na mobilu vypadá rozbitě",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

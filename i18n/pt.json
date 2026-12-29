@@ -241,7 +241,7 @@
  "ui_main": "Principal",
  "ui_pageNav": "Nesta página",
  "ui_illustration": "Ilustração do DevGo em um celular, mostrando o Escudo bloqueando um anúncio de site e o console das DevTools",
- "title_home": "DevGo — O navegador para Android feito para desenvolvedores",
+ "title_home": "DevGo — O navegador para Android feito para desenvolvedores · DevTools",
  "title_privacy": "Política de Privacidade — DevGo",
  "title_terms": "Termos de Uso — DevGo",
  "title_cookies": "Cookies e Armazenamento Local — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Como ver logs da Console no Android",
  "u392": "Como ver o código-fonte da página no Android",
  "u393": "Verifique requisições de rede no Android",
- "u394": "Depure um site que parece quebrado no celular"
+ "u394": "Depure um site que parece quebrado no celular",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

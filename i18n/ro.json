@@ -241,7 +241,7 @@
  "ui_main": "Principal",
  "ui_pageNav": "Pe această pagină",
  "ui_illustration": "Ilustrație cu DevGo pe un telefon, care arată Shield blocând o reclamă a unui site și consola DevTools",
- "title_home": "DevGo — Browserul Android creat pentru dezvoltatori",
+ "title_home": "DevGo — Browserul Android creat pentru dezvoltatori · DevTools",
  "title_privacy": "Politica de confidențialitate — DevGo",
  "title_terms": "Termeni de utilizare — DevGo",
  "title_cookies": "Cookie-uri și stocare locală — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Cum vedeți jurnalele consolei pe Android",
  "u392": "Cum vedeți codul sursă al paginii pe Android",
  "u393": "Verificați cererile de rețea pe Android",
- "u394": "Depanați un site care arată stricat pe mobil"
+ "u394": "Depanați un site care arată stricat pe mobil",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

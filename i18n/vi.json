@@ -241,7 +241,7 @@
  "ui_main": "Chính",
  "ui_pageNav": "Trên trang này",
  "ui_illustration": "Hình minh họa DevGo trên điện thoại, cho thấy Shield đang chặn một quảng cáo trên trang web và console DevTools",
- "title_home": "DevGo — Trình duyệt Android với công cụ dành cho nhà phát triển thật",
+ "title_home": "DevGo — Trình duyệt Android với công cụ dành cho nhà phát triển thật · DevTools",
  "title_privacy": "Chính sách quyền riêng tư — DevGo",
  "title_terms": "Điều khoản sử dụng — DevGo",
  "title_cookies": "Cookie & Bộ nhớ cục bộ — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Cách xem nhật ký console trên Android",
  "u392": "Cách xem mã nguồn trang trên Android",
  "u393": "Kiểm tra yêu cầu mạng trên Android",
- "u394": "Gỡ lỗi trang web trông bị vỡ trên di động"
+ "u394": "Gỡ lỗi trang web trông bị vỡ trên di động",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

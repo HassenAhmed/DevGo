@@ -241,7 +241,7 @@
  "ui_main": "Utama",
  "ui_pageNav": "Di halaman ini",
  "ui_illustration": "Ilustrasi DevGo di ponsel, menampilkan Perisai yang memblokir iklan situs web dan konsol DevTools",
- "title_home": "DevGo — Peramban Android untuk pengembang",
+ "title_home": "DevGo — Peramban Android untuk pengembang · DevTools",
  "title_privacy": "Kebijakan Privasi — DevGo",
  "title_terms": "Ketentuan Penggunaan — DevGo",
  "title_cookies": "Cookie dan Penyimpanan Lokal — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Cara melihat log konsol di Android",
  "u392": "Cara melihat sumber halaman di Android",
  "u393": "Periksa permintaan jaringan di Android",
- "u394": "Debug situs web yang terlihat rusak di seluler"
+ "u394": "Debug situs web yang terlihat rusak di seluler",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

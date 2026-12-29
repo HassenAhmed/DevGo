@@ -241,7 +241,7 @@
  "ui_main": "메인",
  "ui_pageNav": "이 페이지의 내용",
  "ui_illustration": "휴대폰에서 DevGo를 보여 주는 일러스트: 보호막이 웹사이트 광고를 차단하고 DevTools 콘솔이 표시됩니다",
- "title_home": "DevGo — 개발자를 위해 만든 Android 브라우저",
+ "title_home": "DevGo — 개발자를 위해 만든 Android 브라우저 · DevTools",
  "title_privacy": "개인정보 처리방침 — DevGo",
  "title_terms": "이용약관 — DevGo",
  "title_cookies": "Cookie 및 로컬 저장소 — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Android에서 Console 로그 보는 방법",
  "u392": "Android에서 페이지 소스 보는 방법",
  "u393": "Android에서 네트워크 요청 확인하기",
- "u394": "모바일에서 깨져 보이는 웹사이트 디버깅하기"
+ "u394": "모바일에서 깨져 보이는 웹사이트 디버깅하기",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

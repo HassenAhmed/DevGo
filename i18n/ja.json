@@ -241,7 +241,7 @@
  "ui_main": "メイン",
  "ui_pageNav": "このページの内容",
  "ui_illustration": "スマートフォン上のDevGoのイラスト。シールドがウェブサイトの広告をブロックし、DevToolsコンソールを表示しています",
- "title_home": "DevGo — 開発者のために作られたAndroidブラウザ",
+ "title_home": "DevGo — 開発者のために作られたAndroidブラウザ · DevTools",
  "title_privacy": "プライバシーポリシー — DevGo",
  "title_terms": "利用規約 — DevGo",
  "title_cookies": "Cookieとローカルストレージ — DevGo",
@@ -379,5 +379,8 @@
  "u391": "AndroidでConsoleログを表示する方法",
  "u392": "Androidでページのソースを表示する方法",
  "u393": "Androidでネットワークリクエストを確認する",
- "u394": "モバイルで崩れて見えるウェブサイトをデバッグする"
+ "u394": "モバイルで崩れて見えるウェブサイトをデバッグする",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

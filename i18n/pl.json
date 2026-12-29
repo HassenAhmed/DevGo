@@ -241,7 +241,7 @@
  "ui_main": "Główne",
  "ui_pageNav": "Na tej stronie",
  "ui_illustration": "Ilustracja DevGo na telefonie, pokazująca Shield blokujący reklamę witryny i konsolę DevTools",
- "title_home": "DevGo — przeglądarka na Androida stworzona dla programistów",
+ "title_home": "DevGo — przeglądarka na Androida stworzona dla programistów · DevTools",
  "title_privacy": "Polityka prywatności — DevGo",
  "title_terms": "Warunki korzystania — DevGo",
  "title_cookies": "Pliki cookie i pamięć lokalna — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Jak wyświetlać logi Console na Androidzie",
  "u392": "Jak wyświetlić źródło strony na Androidzie",
  "u393": "Sprawdzaj żądania sieciowe na Androidzie",
- "u394": "Debuguj witrynę, która wygląda na zepsutą na telefonie"
+ "u394": "Debuguj witrynę, która wygląda na zepsutą na telefonie",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

@@ -241,7 +241,7 @@
  "ui_main": "หลัก",
  "ui_pageNav": "ในหน้านี้",
  "ui_illustration": "ภาพประกอบ DevGo บนโทรศัพท์ แสดง Shield กำลังบล็อกโฆษณาบนเว็บไซต์และ Console ของ DevTools",
- "title_home": "DevGo — เบราว์เซอร์ Android พร้อมเครื่องมือสำหรับนักพัฒนาจริง",
+ "title_home": "DevGo — เบราว์เซอร์ Android พร้อมเครื่องมือสำหรับนักพัฒนาจริง · DevTools",
  "title_privacy": "นโยบายความเป็นส่วนตัว — DevGo",
  "title_terms": "เงื่อนไขการใช้งาน — DevGo",
  "title_cookies": "คุกกี้ & พื้นที่จัดเก็บในเครื่อง — DevGo",
@@ -379,5 +379,8 @@
  "u391": "วิธีดูบันทึก Console บน Android",
  "u392": "วิธีดูซอร์สหน้าเว็บบน Android",
  "u393": "ตรวจสอบคำขอเครือข่ายบน Android",
- "u394": "ดีบักเว็บไซต์ที่ดูพังบนมือถือ"
+ "u394": "ดีบักเว็บไซต์ที่ดูพังบนมือถือ",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

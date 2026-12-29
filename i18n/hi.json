@@ -241,7 +241,7 @@
  "ui_main": "मुख्य",
  "ui_pageNav": "इस पेज पर",
  "ui_illustration": "फ़ोन पर DevGo का चित्र, जिसमें शील्ड किसी वेबसाइट के विज्ञापन को ब्लॉक कर रही है और DevTools कंसोल दिख रहा है",
- "title_home": "DevGo — डेवलपर के लिए बना Android ब्राउज़र",
+ "title_home": "DevGo — डेवलपर के लिए बना Android ब्राउज़र · DevTools",
  "title_privacy": "गोपनीयता नीति — DevGo",
  "title_terms": "उपयोग की शर्तें — DevGo",
  "title_cookies": "कुकी और स्थानीय स्टोरेज — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Android पर Console लॉग कैसे देखें",
  "u392": "Android पर पेज सोर्स कैसे देखें",
  "u393": "Android पर नेटवर्क रिक्वेस्ट जाँचें",
- "u394": "मोबाइल पर टूटी हुई दिखने वाली वेबसाइट को डीबग करें"
+ "u394": "मोबाइल पर टूटी हुई दिखने वाली वेबसाइट को डीबग करें",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

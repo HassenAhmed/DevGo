@@ -241,7 +241,7 @@
  "ui_main": "Principale",
  "ui_pageNav": "Sur cette page",
  "ui_illustration": "Illustration de DevGo sur un téléphone, montrant le Bouclier bloquant une publicité de site web et la console DevTools",
- "title_home": "DevGo — Le navigateur Android conçu pour les développeurs",
+ "title_home": "DevGo — Le navigateur Android conçu pour les développeurs · DevTools",
  "title_privacy": "Politique de confidentialité — DevGo",
  "title_terms": "Conditions d’utilisation — DevGo",
  "title_cookies": "Cookies et stockage local — DevGo",
@@ -379,5 +379,8 @@
  "u391": "Comment afficher les journaux de Console sur Android",
  "u392": "Comment afficher le code source d’une page sur Android",
  "u393": "Vérifier les requêtes réseau sur Android",
- "u394": "Déboguer un site qui semble cassé sur mobile"
+ "u394": "Déboguer un site qui semble cassé sur mobile",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

@@ -241,7 +241,7 @@
  "ui_main": "Hauptnavigation",
  "ui_pageNav": "Auf dieser Seite",
  "ui_illustration": "Illustration von DevGo auf einem Smartphone, die das Schutzschild beim Blockieren einer Website-Werbung und die DevTools-Konsole zeigt",
- "title_home": "DevGo – der Android-Browser für Entwickler",
+ "title_home": "DevGo – der Android-Browser für Entwickler · DevTools",
  "title_privacy": "Datenschutzerklärung – DevGo",
  "title_terms": "Nutzungsbedingungen – DevGo",
  "title_cookies": "Cookies und lokaler Speicher – DevGo",
@@ -379,5 +379,8 @@
  "u391": "So sehen Sie Console-Protokolle unter Android",
  "u392": "So sehen Sie den Seitenquelltext unter Android",
  "u393": "Netzwerkanfragen auf Android prüfen",
- "u394": "Eine Website debuggen, die auf dem Handy kaputt aussieht"
+ "u394": "Eine Website debuggen, die auf dem Handy kaputt aussieht",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }

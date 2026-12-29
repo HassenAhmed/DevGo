@@ -241,7 +241,7 @@
  "ui_main": "اصلی",
  "ui_pageNav": "در این صفحه",
  "ui_illustration": "تصویر DevGo روی گوشی که Shield و کنسول DevTools را نشان می‌دهد",
- "title_home": "DevGo — مرورگر Android با ابزارهای توسعه‌دهندهٔ واقعی",
+ "title_home": "DevGo — مرورگر Android با ابزارهای توسعه‌دهندهٔ واقعی · DevTools",
  "title_privacy": "سیاست حریم خصوصی — DevGo",
  "title_terms": "شرایط استفاده — DevGo",
  "title_cookies": "کوکی‌ها و ذخیره‌سازی محلی — DevGo",
@@ -379,5 +379,8 @@
  "u391": "چگونه لاگ‌های کنسول را در Android ببینیم",
  "u392": "چگونه منبع صفحه را در Android ببینیم",
  "u393": "بررسی درخواست‌های شبکه روی Android",
- "u394": "اشکال‌زدایی وب‌سایتی که روی موبایل خراب به نظر می‌رسد"
+ "u394": "اشکال‌زدایی وب‌سایتی که روی موبایل خراب به نظر می‌رسد",
+ "u395": "DevGo vs Kiwi Browser",
+ "u396": "DevGo vs Chrome",
+ "u397": "DevGo vs Brave"
 }
