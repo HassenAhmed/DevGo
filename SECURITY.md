@@ -1,10 +1,11 @@
 # Security policy
 
 DevGo is an independent project. The official website is
-https://devgobrowser.com/ and the only official download source is
-the GitHub Releases page of this repository
-(https://github.com/HassenAhmed/DevGo/releases), linked from the website with
-a published SHA-256 checksum for each release.
+https://devgobrowser.com/ and the official download is served from that
+domain, with a published SHA-256 checksum for each release. DevGo is also
+listed on Uptodown and APKPure; APKPure may lag behind the current release.
+The release signing certificate SHA-256 is:
+`37:79:1E:04:B7:0C:9C:90:CB:79:6B:E8:28:A6:9E:A7:73:31:76:A5:BB:F7:B7:0C:97:A4:C4:43:F9:49:69:A3`
 
 ## Reporting a vulnerability
 
@@ -16,7 +17,7 @@ public issue — and wait for instructions.
 
 ## Verifying a download
 
-Download only from the official website's download page or this repository's
-Releases page, then verify the APK's SHA-256 against the checksum published
-on the website before installing. If the checksum differs, delete the file
+Download from the official website's download page (or Uptodown), then
+verify the APK's SHA-256 against the checksum published on the website
+before installing. If the checksum differs, delete the file
 and do not install it.
