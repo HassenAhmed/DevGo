@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Uptodown'da da mevcut",
  "u387": "APKPure",
- "ui_apkpure": "APKPure'da da mevcut"
+ "ui_apkpure": "APKPure'da da mevcut",
+ "u390": "Gerçek DevTools'lu bir Android tarayıcı",
+ "u391": "Android'de konsol günlükleri nasıl görüntülenir",
+ "u392": "Android'de sayfa kaynağı nasıl görüntülenir",
+ "u393": "Android'de ağ isteklerini kontrol edin",
+ "u394": "Mobilde bozuk görünen bir web sitesinde hata ayıklayın"
 }

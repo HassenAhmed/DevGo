@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Uptodown에서도 제공됩니다",
  "u387": "APKPure",
- "ui_apkpure": "APKPure에서도 제공됩니다"
+ "ui_apkpure": "APKPure에서도 제공됩니다",
+ "u390": "실제 DevTools가 있는 Android 브라우저",
+ "u391": "Android에서 Console 로그 보는 방법",
+ "u392": "Android에서 페이지 소스 보는 방법",
+ "u393": "Android에서 네트워크 요청 확인하기",
+ "u394": "모바일에서 깨져 보이는 웹사이트 디버깅하기"
 }

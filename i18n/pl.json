@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Dostępne także na Uptodown",
  "u387": "APKPure",
- "ui_apkpure": "Dostępne także na APKPure"
+ "ui_apkpure": "Dostępne także na APKPure",
+ "u390": "Przeglądarka na Androida z prawdziwymi DevTools",
+ "u391": "Jak wyświetlać logi Console na Androidzie",
+ "u392": "Jak wyświetlić źródło strony na Androidzie",
+ "u393": "Sprawdzaj żądania sieciowe na Androidzie",
+ "u394": "Debuguj witrynę, która wygląda na zepsutą na telefonie"
 }

@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "También disponible en Uptodown",
  "u387": "APKPure",
- "ui_apkpure": "También disponible en APKPure"
+ "ui_apkpure": "También disponible en APKPure",
+ "u390": "Un navegador Android con DevTools reales",
+ "u391": "Cómo ver los registros de Console en Android",
+ "u392": "Cómo ver el código fuente de una página en Android",
+ "u393": "Revisa las solicitudes de red en Android",
+ "u394": "Depura un sitio que se ve roto en el móvil"
 }

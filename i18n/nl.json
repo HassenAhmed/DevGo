@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Ook beschikbaar op Uptodown",
  "u387": "APKPure",
- "ui_apkpure": "Ook beschikbaar op APKPure"
+ "ui_apkpure": "Ook beschikbaar op APKPure",
+ "u390": "Een Android-browser met echte DevTools",
+ "u391": "Console-logs bekijken op Android",
+ "u392": "Paginabron bekijken op Android",
+ "u393": "Netwerkverzoeken controleren op Android",
+ "u394": "Een website debuggen die er op mobiel kapot uitziet"
 }

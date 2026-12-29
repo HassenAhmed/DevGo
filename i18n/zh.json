@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "也可在 Uptodown 获取",
  "u387": "APKPure",
- "ui_apkpure": "也可在 APKPure 获取"
+ "ui_apkpure": "也可在 APKPure 获取",
+ "u390": "一款带真正 DevTools 的 Android 浏览器",
+ "u391": "如何在 Android 上查看 Console 日志",
+ "u392": "如何在 Android 上查看页面源代码",
+ "u393": "在 Android 上检查网络请求",
+ "u394": "调试在手机上看起来损坏的网站"
 }

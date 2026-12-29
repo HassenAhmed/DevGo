@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Även tillgänglig på Uptodown",
  "u387": "APKPure",
- "ui_apkpure": "Även tillgänglig på APKPure"
+ "ui_apkpure": "Även tillgänglig på APKPure",
+ "u390": "En Android-webbläsare med riktiga DevTools",
+ "u391": "Visa Console-loggar på Android",
+ "u392": "Visa sidkälla på Android",
+ "u393": "Kontrollera nätverksförfrågningar på Android",
+ "u394": "Felsök en webbplats som ser trasig ut på mobilen"
 }

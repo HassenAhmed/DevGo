@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Uptodownでも入手できます",
  "u387": "APKPure",
- "ui_apkpure": "APKPureでも入手できます"
+ "ui_apkpure": "APKPureでも入手できます",
+ "u390": "本物のDevToolsを搭載したAndroidブラウザー",
+ "u391": "AndroidでConsoleログを表示する方法",
+ "u392": "Androidでページのソースを表示する方法",
+ "u393": "Androidでネットワークリクエストを確認する",
+ "u394": "モバイルで崩れて見えるウェブサイトをデバッグする"
 }

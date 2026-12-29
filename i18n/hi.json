@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Uptodown पर भी उपलब्ध",
  "u387": "APKPure",
- "ui_apkpure": "APKPure पर भी उपलब्ध"
+ "ui_apkpure": "APKPure पर भी उपलब्ध",
+ "u390": "असली DevTools वाला Android ब्राउज़र",
+ "u391": "Android पर Console लॉग कैसे देखें",
+ "u392": "Android पर पेज सोर्स कैसे देखें",
+ "u393": "Android पर नेटवर्क रिक्वेस्ट जाँचें",
+ "u394": "मोबाइल पर टूटी हुई दिखने वाली वेबसाइट को डीबग करें"
 }

@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Disponibil și pe Uptodown",
  "u387": "APKPure",
- "ui_apkpure": "Disponibil și pe APKPure"
+ "ui_apkpure": "Disponibil și pe APKPure",
+ "u390": "Un browser Android cu DevTools reale",
+ "u391": "Cum vedeți jurnalele consolei pe Android",
+ "u392": "Cum vedeți codul sursă al paginii pe Android",
+ "u393": "Verificați cererile de rețea pe Android",
+ "u394": "Depanați un site care arată stricat pe mobil"
 }

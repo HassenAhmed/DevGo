@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "Juga tersedia di Uptodown",
  "u387": "APKPure",
- "ui_apkpure": "Juga tersedia di APKPure"
+ "ui_apkpure": "Juga tersedia di APKPure",
+ "u390": "Browser Android dengan DevTools sungguhan",
+ "u391": "Cara melihat log konsol di Android",
+ "u392": "Cara melihat sumber halaman di Android",
+ "u393": "Periksa permintaan jaringan di Android",
+ "u394": "Debug situs web yang terlihat rusak di seluler"
 }

@@ -374,5 +374,10 @@
  "u386": "Uptodown",
  "ui_uptodown": "K dispozici také na Uptodown",
  "u387": "APKPure",
- "ui_apkpure": "K dispozici také na APKPure"
+ "ui_apkpure": "K dispozici také na APKPure",
+ "u390": "Prohlížeč pro Android se skutečnými DevTools",
+ "u391": "Jak zobrazit záznamy konzole na Androidu",
+ "u392": "Jak zobrazit zdrojový kód stránky na Androidu",
+ "u393": "Kontrola síťových požadavků na Androidu",
+ "u394": "Ladění webu, který na mobilu vypadá rozbitě"
 }
