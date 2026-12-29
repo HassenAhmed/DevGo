@@ -21,3 +21,8 @@ Download from the official website's download page (or Uptodown), then
 verify the APK's SHA-256 against the checksum published on the website
 before installing. If the checksum differs, delete the file
 and do not install it.
+
+Machine-readable contact: https://devgobrowser.com/.well-known/security.txt
+(email support@devgobrowser.com). Some stores display the signing
+certificate's MD5 fingerprint (`027b7772dac6ba2451f88a5797c0469a`); it is
+the same certificate as the SHA-256 above. Verify against the SHA-256.
