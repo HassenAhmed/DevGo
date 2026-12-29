@@ -26,3 +26,47 @@ Machine-readable contact: https://devgobrowser.com/.well-known/security.txt
 (email support@devgobrowser.com). Some stores display the signing
 certificate's MD5 fingerprint (`027b7772dac6ba2451f88a5797c0469a`); it is
 the same certificate as the SHA-256 above. Verify against the SHA-256.
+
+## Shield filter sources
+
+Verified against the DevGo 2.0.0 source catalog:
+
+- Bundled and on by default, authored for DevGo (MIT): "DevGo starter:
+  advertising" (62 network rules) and "DevGo starter: trackers" (68 rules).
+  "DevGo strict tracker additions" (35 rules) loads only in Strict tracking
+  mode. Tag managers and CDNs are deliberately not listed.
+- Optional, off by default, downloaded only if the user switches them on
+  (HTTPS only, validated, last-good copy kept; manual or at most every
+  7 days while enabled): EasyList and EasyPrivacy (https://easylist.to,
+  GPLv3+ / CC BY-SA 3.0 dual) and Peter Lowe's ad server list
+  (https://pgl.yoyo.org/adservers/, free for personal use with attribution).
+  DevGo does not bundle their text.
+- Phishing/malware hosts, on by default and matched on the device (the
+  checked address is never sent anywhere): abuse.ch URLhaus
+  (https://urlhaus.abuse.ch, CC0) and Phishing.Database active domains
+  (https://github.com/mitchellkrogza/Phishing.Database, MIT). Each list can
+  be switched off.
+- Users can add custom HTTPS lists/rules. Backend-advertised ad lists
+  download only after a SHA-256 match and validation and are block-only
+  (exception rules dropped). No blocking-rate percentage is claimed; none
+  has been independently measured.
+
+## Threat model
+
+DevGo reduces requests to known ad/tracker hosts on websites, pop-ups
+without a tap, repeated automatic redirects, opening known
+phishing/malware hosts (local check, warning first), and plain-HTTP
+exposure (HTTPS first, insecure pages marked; not HTTPS-only). Private
+tabs isolate local data and disable DevTools and ads there.
+
+DevGo does not protect against a compromised device, malware already
+installed, a trusted site misusing data the user gives it, downloads the
+user opens, phishing hosts not yet listed, or network-level observation.
+It is not a VPN, proxy, Tor client or anonymity tool and does not hide the
+IP address or the user from websites or the network provider. It runs on
+Android WebView, so WebView updates matter. Labelled start-page ads
+(Start.io/sponsored, never in private tabs or injected into websites),
+always-on install counting via an installation identifier, and optional
+off-by-default usage statistics remain disclosed data flows; DevGo is not
+ad-free or no-tracking. No independent security audit or certification is
+claimed.
